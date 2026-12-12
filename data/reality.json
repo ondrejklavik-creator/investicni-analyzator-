@@ -22072,7 +22072,7 @@
       "unconfirmed_items": 1,
       "unconfirmed_comparables": 1,
       "comparable_observations_added": 72,
-      "note": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny."
+      "note": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny. Kompatibilita webu 1.2: archivní price/purchase u rezervované Havlíčkovy65m² uchovávají výslovně označenou poslední známou cenu z11.12., protože aplikace odmítá null v archivu; current_price_czk/current_purchase_czk a srovnávací cena jsou null. Byt není v aktivní nabídce ani cenových statistikách. První zápis této kontroly byl klientem odmítnut; následuje oprava v témže běhu, bez nové kontroly zdrojů či dalších pozorování."
     },
     "price_conflicts": [
       {
@@ -56034,10 +56034,10 @@
     }
   ],
   "github_written": true,
-  "published_at": "2026-12-12T00:15:43Z",
+  "published_at": "2026-12-12T00:19:00Z",
   "last_successful_check": "2026-12-12",
   "update_status": "partial",
-  "update_message": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny.",
+  "update_message": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny. Kompatibilita webu 1.2: archivní price/purchase u rezervované Havlíčkovy65m² uchovávají výslovně označenou poslední známou cenu z11.12., protože aplikace odmítá null v archivu; current_price_czk/current_purchase_czk a srovnávací cena jsou null. Byt není v aktivní nabídce ani cenových statistikách. První zápis této kontroly byl klientem odmítnut; následuje oprava v témže běhu, bez nové kontroly zdrojů či dalších pozorování.",
   "archive": [
     {
       "id": "market-20261029-0",
@@ -59582,7 +59582,7 @@
     {
       "id": "sreality-3710541900",
       "property_id": "sreality-3710541900",
-      "name": "Byt 2+1 v původním stavu, Havlíčkova, 65 m²",
+      "name": "REZERVOVÁNO – Byt 2+1 v původním stavu, Havlíčkova, 65 m² (poslední známá cena)",
       "city": "Mladá Boleslav",
       "district": "Mladá Boleslav II",
       "street": "Havlíčkova",
@@ -59596,9 +59596,9 @@
       "land_area_m2": null,
       "floors": 9,
       "floor": 3,
-      "price": null,
-      "purchase": null,
-      "price_per_m2_czk": null,
+      "price": 4590000,
+      "purchase": 4590000,
+      "price_per_m2_czk": 70615,
       "url": "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70",
       "source": "Vendula Snížková",
       "checked_at": "2026-12-12",
@@ -59620,7 +59620,7 @@
       "analysisStatus": "nevyhodnoceno",
       "priority": 3,
       "priority_basis": "Původní stav bytu v požadovaném městě, priorita pro technickou prohlídku a rozpočet. Bez doložených nákladů a prodejního srovnání není ziskovost vyhodnocena.",
-      "notes": "Zakázka 00070, 2. patro = 3. NP z 9, výtah. Původní byt s obloženým umakartovým jádrem; revitalizace domu není rekonstrukce bytu. Zveřejněná výměra 65 m², lodžie 4 m² a sklep 2 m² zvlášť, čistá podlahová plocha není jednoznačně oddělena, doložit půdorys. Cena včetně provize, poplatků a právního servisu. Inzerent slibuje vyklizení před předáním; některé obrázky jsou označené AI upravené vizualizace, neověřeny jako současný stav. Od ostatních Havlíčkových se liší zakázkou, plochou 65 m², původním stavem a podlažím; bez prokázané identity není slučováno. První záchyt ve výpisu 30.11.2026 (Havlíčkova 65 m², 4,59 mil. Kč), konkrétní detail poprvé ověřen 1.12.2026. 11.12.2026 vlastní detail makléřky zakázky 00070 potvrzuje stejný byt, cenu 4 590 000 Kč, původní stav a 3. NP z 9. Primární Sreality opakovaně nepřístupný; ID zachováno. Čistá plocha nadále vyžaduje rozpis, vizualizace nejsou dokumentace stavu. 12.12.2026 potvrzena rezervace na vlastním webu makléřky, současná číselná cena nezveřejněna; poslední známých 4 590 000 Kč zůstává v historii.",
+      "notes": "REZERVOVÁNO k 12.12.2026. Archivní cena 4 590 000 Kč je poslední známá zveřejněná cena z 11.12.2026, nikoli dnešní nabídka. Současná cena není zveřejněna (current_price_czk:null); srovnávací cena je null a byt je mimo statistiky. Zakázka 00070, 2. patro = 3. NP z 9, výtah. Původní byt s obloženým umakartovým jádrem; revitalizace domu není rekonstrukce bytu. Zveřejněná výměra 65 m², lodžie 4 m² a sklep 2 m² zvlášť, čistá podlahová plocha není jednoznačně oddělena, doložit půdorys. Cena včetně provize, poplatků a právního servisu. Inzerent slibuje vyklizení před předáním; některé obrázky jsou označené AI upravené vizualizace, neověřeny jako současný stav. Od ostatních Havlíčkových se liší zakázkou, plochou 65 m², původním stavem a podlažím; bez prokázané identity není slučováno. První záchyt ve výpisu 30.11.2026 (Havlíčkova 65 m², 4,59 mil. Kč), konkrétní detail poprvé ověřen 1.12.2026. 11.12.2026 vlastní detail makléřky zakázky 00070 potvrzuje stejný byt, cenu 4 590 000 Kč, původní stav a 3. NP z 9. Primární Sreality opakovaně nepřístupný; ID zachováno. Čistá plocha nadále vyžaduje rozpis, vizualizace nejsou dokumentace stavu. 12.12.2026 potvrzena rezervace na vlastním webu makléřky, současná číselná cena nezveřejněna; poslední známých 4 590 000 Kč zůstává v historii.",
       "priceHistory": [
         {
           "date": "2026-12-01",
@@ -59774,7 +59774,12 @@
       "last_known_price_czk": 4590000,
       "archived": true,
       "archived_at": "2026-12-12",
-      "archive_reason": "12.12.2026 vlastní detail makléřky zakázky 00070 výslovně rezervováno a bez aktuální číselné ceny. Rezervace není důkaz prodeje; vyřazeno z aktivního investičního výběru."
+      "archive_reason": "12.12.2026 vlastní detail makléřky zakázky 00070 výslovně rezervováno a bez aktuální číselné ceny. Rezervace není důkaz prodeje; vyřazeno z aktivního investičního výběru.",
+      "current_price_czk": null,
+      "current_purchase_czk": null,
+      "price_is_historical": true,
+      "price_status": "withdrawn",
+      "price_checked_at": "2026-12-11"
     },
     {
       "verified": false,
@@ -60180,11 +60185,11 @@
     }
   ],
   "pipeline": {
-    "last_scheduled_publication": "2026-12-12T00:15:43Z",
+    "last_scheduled_publication": "2026-12-12T00:19:00Z",
     "last_manual_publication": "2026-11-18T23:59:48Z",
     "scheduled_publication_status": "published",
-    "note": "Skutečný naplánovaný zápis 12. 12. 2026 s částečným pokrytím: 0 nových potvrzených unikátních nemovitostí, 0 nových číselných změn cen, 1 nová rezervace, 2 archivované položky a 72 srovnávacích pozorování. Historie zachována.",
-    "last_attempt_at": "2026-12-12T00:15:43Z",
+    "note": "Skutečný naplánovaný zápis 12. 12. 2026 s částečným pokrytím: 0 nových potvrzených unikátních nemovitostí, 0 nových číselných změn cen, 1 nová rezervace, 2 archivované položky a 72 srovnávacích pozorování. Historie zachována. První pokus odmítl klient; archivní cena označena jako historická a oprava publikována v témže plánovaném běhu, bez dalších pozorování.",
+    "last_attempt_at": "2026-12-12T00:19:00Z",
     "last_attempt_status": "published",
     "automation_id": "6ae3ab64b5288191b5258dacd66b3804"
   },
@@ -61086,7 +61091,7 @@
       "snapshot": "data/history/reality-2026-12-10T23-28-57Z.json"
     },
     {
-      "at": "2026-12-12T00:15:43Z",
+      "at": "2026-12-12T00:19:00Z",
       "kind": "naplánovaná",
       "status": "published",
       "checked_at": "2026-12-12",
@@ -61107,8 +61112,22 @@
       "unconfirmed_items": 1,
       "unconfirmed_comparables": 1,
       "comparable_observations_added": 72,
-      "note": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny.",
-      "snapshot": "data/history/reality-2026-12-12T00-15-22Z.json"
+      "note": "Kontrola 12. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 nových číselných změn cen. Havlíčkova 65 m² / zakázka 00070 je nově rezervována na vlastním webu makléřky; současná číselná cena je stažena (null). Přesunuta do archivu s checked_at 12. 12. a zachovanou cenovou historií. Havlíčkova 50 m² / 3095658572 je při opakovaném načtení nepřístupná; přesunuta do archivu s posledním skutečným checked_at 11. 12. Prodej není doložen. Podobná nabídka 2964545612 byla znovu otevřena za 4,19 mil. Kč, totožnost stále nevyřešena; nejde o potvrzené zlevnění. U Cukrovaru, RE/MAX 454572 / 273-NP05794, dnes poprvé otevřen za 8,2 mil. Kč, přibližně 103 m²; inzerát nabízí dvě nerozlišené jednotky. Pouze tip mimo items a comparables, totožnost se starším bytem 108 m² neověřena. Bratří Bendů zůstává na 9 mil. Kč a Pražská 449346 na 5,25 mil. Kč, včerejší změny se znovu nepočítají. Celkem 40 hlavních nabídek, 15 dalších objektů odděleně, 106 srovnávacích záznamů a 72 dnešních srovnávacích pozorování. Způsobilý vzorek klesl z 30 na 29 kvůli nedostupnosti jednoho detailu, nikoli změně tržní ceny. Výběrově prověřeno všech 12 požadovaných zdrojů a místní RK. Reality.cz a CENTURY 21 nepřístupné v nástroji; Bidli, Dumrealit a eReality pouze dostupné výpisy bez nového ověřeného lokálního detailu. iDNES po opakování čitelný. Celá historie zachována. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny. Kompatibilita webu 1.2: archivní price/purchase u rezervované Havlíčkovy65m² uchovávají výslovně označenou poslední známou cenu z11.12., protože aplikace odmítá null v archivu; current_price_czk/current_purchase_czk a srovnávací cena jsou null. Byt není v aktivní nabídce ani cenových statistikách. První zápis této kontroly byl klientem odmítnut; následuje oprava v témže běhu, bez nové kontroly zdrojů či dalších pozorování.",
+      "snapshot": "data/history/reality-2026-12-12T00-15-22Z.json",
+      "publication_attempts": [
+        {
+          "at": "2026-12-12T00:15:43Z",
+          "status": "failed_web_validation",
+          "commit": "5694e4623579436694e3c2f2afc3fd94a3160ef3",
+          "error": "Web 1.2 odmítl archivní položku s price/purchase:null; aplikace ponechala poslední uložená data."
+        },
+        {
+          "at": "2026-12-12T00:19:00Z",
+          "status": "published",
+          "note": "Datová oprava pro stejný běh, archivní cena historická, současná cena null, bez změny kódu."
+        }
+      ],
+      "correction_snapshot": "data/history/reality-2026-12-12T00-18-33Z.json"
     }
   ],
   "additional_objects_review": {
