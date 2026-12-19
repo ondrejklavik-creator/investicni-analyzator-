@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "version": 3,
-  "collected_at": "2026-12-19",
+  "collected_at": "2026-12-20",
   "scope": "Mladá Boleslav a okolí do 30 km; hlavní výběr čtyři požadovaná města",
   "coverage": "partial_public_web_search_not_exhaustive",
-  "verification_note": "Skutečná kontrola19.12.2026 otevřením107 dosavadních konkrétníchURL a doplňujících zdrojů. Lidická výslovně ukončena, staré checked_at zachováno. Ostatní dříve nepotvrzené záznamy bez nového ověření ponechány se starými daty. Načtené kopie mohou být starší; fotografie a dokumentace neověřeny. Zmizení není důkaz prodeje.",
+  "verification_note": "Skutečná kontrola20.12.2026 otevřením106 dosavadních konkrétníchURL a doplňujících detailů. Nová zakázka419 ověřena na vlastnímRealityDirect aSreality. Dříve nepotvrzené záznamy bez nového ověření ponechány se starými daty. Načtené kopie mohou být starší; fotografie a dokumentace neověřeny. Zmizení není důkaz prodeje.",
   "items": [
     {
       "id": "sreality-2028593228",
@@ -27,7 +27,7 @@
       "price_per_m2_czk": 56371,
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -547,6 +547,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3495000,
+          "area": 62,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "first_seen_at": "2026-10-31",
@@ -559,7 +571,7 @@
       "notes": "Před rekonstrukcí; památkové území. Titulek Vaněčkova, text Husovo náměstí; přesná adresa neověřena.",
       "priority": 1,
       "priority_basis": "Přednost bytům k rekonstrukci a doloženému dvougeneračnímu uspořádání; pořadí pro další technické, právní a rozpočtové ověření. Cena, výměra a chybějící údaje se posuzují jednotlivě. Nejde o pořadí podle vypočtené ziskovosti.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "status": "active",
       "related_offer_ids": [
         "next-N118604"
@@ -590,8 +602,8 @@
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/mlada-boleslav-mlada-boleslav-iii-pod-borkem/3393937484"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-29",
       "baseline": false,
       "verified": true,
@@ -862,6 +874,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "1+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 2990000,
+          "area": 32.7,
+          "url": "https://nemovitosti.edoreality.cz/reality/prodej-bytu-1-kk-pod-borkem-mlada-boleslav-4401/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "1+kk"
         }
       ]
     },
@@ -878,7 +902,7 @@
       "floors": null,
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -1380,6 +1404,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4690000,
+          "area": 69.14,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "purchase": 4690000,
@@ -1391,7 +1427,7 @@
       "condition": "Před rekonstrukcí",
       "city": "Mladá Boleslav",
       "archived": false,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "status": "active",
       "district": "Mladá Boleslav II",
       "street": "Havlíčkova",
@@ -1428,7 +1464,7 @@
       "price_per_m2_czk": 114750,
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -1908,6 +1944,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4590000,
+          "area": 40,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "first_seen_at": "2026-10-31",
@@ -1921,7 +1969,7 @@
       "priority": 5,
       "priority_basis": "Přednost bytům k rekonstrukci a doloženému dvougeneračnímu uspořádání; pořadí pro další technické, právní a rozpočtové ověření. Cena, výměra a chybějící údaje se posuzují jednotlivě. Nejde o pořadí podle vypočtené ziskovosti.",
       "archived": false,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "archive_reason": "3. 11. 2026 detail opakovaně HTTP 404; dostupnost nepotvrzena. Poslední checked_at 2.11. ponecháno; zmizení není důkaz prodeje.",
       "status": "active",
       "restored_at": "2026-11-08"
@@ -1932,8 +1980,8 @@
       "land_area_m2": null,
       "floors": null,
       "floor": 1,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-22",
       "baseline": false,
       "verified": true,
@@ -2303,6 +2351,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 2750000,
+          "area": 86,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3172192332",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     },
@@ -2312,8 +2372,8 @@
       "floor": null,
       "first_seen_at": "2026-11-24",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -2667,6 +2727,18 @@
           "condition": "V rekonstrukci",
           "ownership": null,
           "layout": null
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5950000,
+          "area": 150,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-iii-kordinu/1451389004",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "V rekonstrukci",
+          "ownership": null,
+          "layout": null
         }
       ]
     },
@@ -2691,8 +2763,8 @@
       "price_per_m2_czk": 33250,
       "source": "Sreality / FINAL 25 Reality",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1311268940",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-03",
       "baseline": false,
       "verified": true,
@@ -2918,6 +2990,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": null
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3990000,
+          "area": 120,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1311268940",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": null
         }
       ]
     },
@@ -2934,7 +3018,7 @@
       "floors": 3,
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-cejetice-gorkeho/333923148",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -3441,6 +3525,18 @@
           "condition": "Částečně rekonstruovaný",
           "ownership": null,
           "layout": "2+1 a 2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 9500000,
+          "area": 200,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-cejetice-gorkeho/333923148",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Částečně rekonstruovaný",
+          "ownership": null,
+          "layout": "2+1 a 2+1"
         }
       ],
       "purchase": 9500000,
@@ -3462,7 +3558,7 @@
       "priority": 10,
       "priority_basis": "Přednost bytům k rekonstrukci a doloženému dvougeneračnímu uspořádání; pořadí pro další technické, právní a rozpočtové ověření. Cena, výměra a chybějící údaje se posuzují jednotlivě. Nejde o pořadí podle vypočtené ziskovosti.",
       "archived": false,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "archive_reason": "6.11.2026 iDNES jednou načten za 9 500 000 Kč, opakování HTTP 429; Sreality stejné zakázky 2026015 načtena za 9 990 000 Kč (starší verze). Rozpor není potvrzené denní zlevnění. Do vyjasnění mimo aktuální výběr; checked_at posledního nesporného stavu 5.11. zachováno. 7.11.2026 iDNES 429, Bazoš stejného popisu 9 500 000 Kč, Sreality stále 9 990 000 Kč. Cenový rozpor trvá.",
       "alternate_urls": [
         "https://reality.bazos.cz/inzerat/225988304/prodej-dvougeneracniho-rodinneho-domu-42-cejetice-mlada-b.php",
@@ -3483,7 +3579,7 @@
       "floors": null,
       "source": "Bazoš",
       "url": "https://reality.bazos.cz/inzerat/225685993/rodinny-dum-k-rekonstrukci-270-m-pozemek-372-m.php",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -3996,6 +4092,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": "5 a více pokojů"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 9735000,
+          "area": 270,
+          "url": "https://reality.bazos.cz/inzerat/225685993/rodinny-dum-k-rekonstrukci-270-m-pozemek-372-m.php",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": "5 a více pokojů"
         }
       ],
       "purchase": 9735000,
@@ -4016,7 +4124,7 @@
       "status": "active",
       "priority": 12,
       "priority_basis": "Pořadí k technické a právní prověrce; bez doložených rekonstrukčních nákladů a prodejní ceny není ziskovost potvrzena.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/dum/vicegeneracni-dum/mlada-boleslav-mlada-boleslav-iii-kominicke-schody/3829596236"
       ]
@@ -4028,8 +4136,8 @@
       "floor": null,
       "ownership": "Osobní",
       "photos_verified": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-10",
       "baseline": false,
       "verified": true,
@@ -4507,6 +4615,18 @@
           "condition": "Rozestavěný",
           "ownership": "Osobní",
           "layout": "10 místností dle inzerátu"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8980000,
+          "area": 294,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-bakov-nad-jizerou-cechova/4006244428",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Rozestavěný",
+          "ownership": "Osobní",
+          "layout": "10 místností dle inzerátu"
         }
       ]
     },
@@ -4535,7 +4655,7 @@
         "permit_verified": false
       },
       "commission_czk": null,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -5049,18 +5169,30 @@
           "condition": "Převážně původní, částečné úpravy",
           "ownership": "Osobní",
           "layout": "2+1 a 2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8780000,
+          "area": 186,
+          "url": "https://www.ceskereality.cz/prodej/rodinne-domy/rodinne-domy/benatky-nad-jizerou/prodej-rodinneho-domu-186-m2-prazska-3930799.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Převážně původní, částečné úpravy",
+          "ownership": "Osobní",
+          "layout": "2+1 a 2+1"
         }
       ],
       "priority": 14,
       "priority_basis": "Pořadí k technické a právní prověrce; bez doložených rekonstrukčních nákladů a prodejní ceny není ziskovost potvrzena.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "status": "active"
     },
     {
       "first_seen_at": "2026-11-17",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "address": null,
@@ -5488,6 +5620,18 @@
           "condition": "Vhodný k rekonstrukci dle popisu, parametry uvádějí velmi dobrý stav",
           "ownership": null,
           "layout": "2× dispozičně 2+1, obytné podkroví"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 14990000,
+          "area": 290,
+          "url": "https://www.videobydleni.cz/detail/4423741/prodej-rodinneho-domu-havlickova-mlada-boleslav-mlada-boleslav-ii-havlickova-290m2",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Vhodný k rekonstrukci dle popisu, parametry uvádějí velmi dobrý stav",
+          "ownership": null,
+          "layout": "2× dispozičně 2+1, obytné podkroví"
         }
       ]
     },
@@ -5506,8 +5650,8 @@
       "linkType": "detail-overen",
       "first_seen_at": "2026-11-09",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "status": "active",
       "renovation": null,
       "resale": null,
@@ -5995,6 +6139,18 @@
           "condition": "V rekonstrukci",
           "ownership": "Osobní",
           "layout": "5 a více pokojů"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6900000,
+          "area": 206.7,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-cejeticky-dlouha/3404267596",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "V rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "5 a více pokojů"
         }
       ]
     },
@@ -6011,7 +6167,7 @@
       "floors": 2,
       "source": "NEXT REALITY HARMONY",
       "url": "https://www.nextreality.cz/detail/120080/prodej-rodinneho-domu-147-m",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -6540,6 +6696,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 7990000,
+          "area": 147.9,
+          "url": "https://www.nextreality.cz/detail/120080/prodej-rodinneho-domu-147-m",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": "4+1"
         }
       ],
       "purchase": 7990000,
@@ -6560,7 +6728,7 @@
       "status": "active",
       "priority": 17,
       "priority_basis": "Pořadí k technické a právní prověrce; bez doložených rekonstrukčních nákladů a prodejní ceny není ziskovost potvrzena.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "archived_at": "2026-11-07",
       "archive_reason": "7.11.2026 načten rozpor stejné zakázky N120080: Bazoš 7 990 000 Kč, Sreality 8 490 000 Kč, NEXT REALITY 8 750 000 Kč. Různé stáří cache; cena pro koupi nepotvrzena. Poslední nesporné checked_at 6.11. ponecháno; není důkaz prodeje.",
       "alternate_urls": [
@@ -6598,7 +6766,7 @@
       "purchase": 7990000,
       "price_per_m2_czk": 55486,
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -7089,10 +7257,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": "5 a více pokojů"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 7990000,
+          "area": 144,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mnichovo-hradiste-mnichovo-hradiste-arnoldova/507646796",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": "5 a více pokojů"
         }
       ],
       "priority_basis": "Pořadí technické a právní prověrky; bez podloženého rozpočtu a prodejní ceny není potvrzená ziskovost.",
-      "last_attempt_at": "2026-12-19"
+      "last_attempt_at": "2026-12-20"
     },
     {
       "address": "S. K. Neumanna 880/2, Mladá Boleslav III",
@@ -7101,8 +7281,8 @@
       "floor": 1,
       "ownership": "Osobní",
       "photos_verified": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-10",
       "baseline": false,
       "verified": true,
@@ -7570,6 +7750,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1 upravený na 3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4790000,
+          "area": 64,
+          "url": "https://realt.cz/prodej-byt-2-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-iii-s-k-neumanna-880-2-64-m2-2122606",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1 upravený na 3+kk"
         }
       ]
     },
@@ -7582,8 +7774,8 @@
       "floors": 3,
       "floor": 2,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -8031,6 +8223,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4490000,
+          "area": 63,
+          "url": "https://www.ceskereality.cz/prodej/byty/byty-2-1/mlada-boleslav/prodej-bytu-2-1-68-m2-dukelska-3910738.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ]
     },
@@ -8057,7 +8261,7 @@
       "purchase": 4395000,
       "price_per_m2_czk": 51105,
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -8556,10 +8760,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4395000,
+          "area": 86,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2068168780",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "priority_basis": "Priorita technické a právní prověrky; bez podloženého rozpočtu a prodejní ceny není potvrzena ziskovost.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "related_offer_ids": [
         "next-N118604"
       ]
@@ -8577,7 +8793,7 @@
       "floors": 3,
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-s-k-neumanna/3218584396",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -9043,6 +9259,18 @@
           "condition": null,
           "ownership": null,
           "layout": "3+kk a 2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 12990000,
+          "area": 198,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-s-k-neumanna/3218584396",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": null,
+          "ownership": null,
+          "layout": "3+kk a 2+1"
         }
       ],
       "purchase": 12990000,
@@ -9052,7 +9280,7 @@
       "baseline": true,
       "first_seen_at": "2026-10-31",
       "archived": false,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "attempts": [
         {
           "date": "2026-11-03",
@@ -9076,8 +9304,8 @@
       ]
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-10-31",
       "baseline": false,
       "status": "active",
@@ -9632,12 +9860,24 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4990000,
+          "area": 67.19,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-jaselska/3545252684",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -10144,13 +10384,25 @@
           "condition": "Udržovaný, nutná modernizace",
           "ownership": null,
           "layout": "2 byty v podkroví + nebytové přízemí dle prodejce"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 11900000,
+          "area": 200,
+          "url": "https://www.ersreality.cz/prodej-rodinneho-domu-mnichovo-hradiste-okres-mlada-boleslav-prodej-rodinneho-domu-200-m2-mnichovo-hradiste-centrum-651",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný, nutná modernizace",
+          "ownership": null,
+          "layout": "2 byty v podkroví + nebytové přízemí dle prodejce"
         }
       ],
       "priority_basis": "Pořadí k technické a právní prověrce. Bez ověřeného rozpočtu rekonstrukce, rezervy, dalších nákladů a srovnatelné prodejní ceny nelze potvrdit ziskovost."
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -10647,6 +10899,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5190000,
+          "area": 62,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-s-k-neumanna/4008968268",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "priority_basis": "Pořadí k technické a právní prověrce. Bez ověřeného rozpočtu rekonstrukce, rezervy, dalších nákladů a srovnatelné prodejní ceny nelze potvrdit ziskovost."
@@ -10657,8 +10921,8 @@
       "land_area_m2": null,
       "floors": 5,
       "floor": 2,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -11121,6 +11385,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "4+1 (původně 3+1)"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5450000,
+          "area": 73.5,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/benatky-nad-jizerou-benatky-nad-jizerou-ii-platanova/3408203852",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "4+1 (původně 3+1)"
         }
       ]
     },
@@ -11149,8 +11425,8 @@
       "price_per_m2_czk": 33883,
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1284137036",
       "source": "Sreality / FINAL 25 Reality",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-30",
       "baseline": false,
       "verified": true,
@@ -11411,6 +11687,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": null
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3490000,
+          "area": 103,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1284137036",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": null
         }
       ]
     },
@@ -11423,8 +11711,8 @@
       "land_area_m2": null,
       "floor": 4,
       "floors": 8,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-14",
       "baseline": false,
       "verified": true,
@@ -11866,6 +12154,18 @@
           "condition": "Udržovaný původní stav",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6150000,
+          "area": 76,
+          "url": "https://realt.cz/prodej-byt-3-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-ii-82-m2-2139453",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný původní stav",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     },
@@ -11877,8 +12177,8 @@
       "land_area_m2": null,
       "floors": 3,
       "floor": 3,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-12",
       "baseline": false,
       "verified": true,
@@ -12332,12 +12632,24 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5500000,
+          "area": 75,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/2295341132",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "4+1"
         }
       ]
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-16",
       "baseline": false,
       "status": "active",
@@ -12770,14 +13082,26 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "1+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4200000,
+          "area": 40.67,
+          "url": "https://www.nemovitosti.edoreality.cz/reality/prodej-bytu-1-1-v-ov-v-mlade-boleslavi-17-listopadu-4296/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "1+1"
         }
       ]
     },
     {
       "first_seen_at": "2026-11-18",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "address": "Regnerova 1091, Mladá Boleslav III",
@@ -13196,6 +13520,18 @@
           "condition": "Po rekonstrukci, podle popisu z roku 2015",
           "ownership": null,
           "layout": "2+1 a 3+kk, v suterénu prostor 1+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 12890000,
+          "area": 219,
+          "url": "https://stredo.ceskereality.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/prodej-rodinneho-domu-219-m2-regnerova-3829232.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci, podle popisu z roku 2015",
+          "ownership": null,
+          "layout": "2+1 a 3+kk, v suterénu prostor 1+1"
         }
       ]
     },
@@ -13212,7 +13548,7 @@
       "floors": 1,
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mnichovo-hradiste-mnichovo-hradiste-/2911051852",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "linkType": "detail-overen",
       "detail_verified": true,
       "photos_verified": false,
@@ -13725,6 +14061,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": "3 pokoje"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 1899999,
+          "area": 77,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mnichovo-hradiste-mnichovo-hradiste-/2911051852",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": "3 pokoje"
         }
       ],
       "purchase": 1899999,
@@ -13742,11 +14090,11 @@
       "status": "active",
       "priority": 32,
       "priority_basis": "Pořadí k technické a právní prověrce; bez doložených rekonstrukčních nákladů a prodejní ceny není ziskovost potvrzena.",
-      "last_attempt_at": "2026-12-19"
+      "last_attempt_at": "2026-12-20"
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-16",
       "baseline": false,
       "status": "active",
@@ -14183,6 +14531,18 @@
           "condition": "Dobrý dle nabídky",
           "ownership": null,
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8795000,
+          "area": 162,
+          "url": "https://reality.bazos.cz/inzerat/225700394/mlada-boleslav-debr-prodej-rd-41-162-m2-garaz-okr-m.php",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Dobrý dle nabídky",
+          "ownership": null,
+          "layout": "4+1"
         }
       ]
     },
@@ -14214,7 +14574,7 @@
       "purchase": 4390000,
       "price_per_m2_czk": 93404,
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -14713,10 +15073,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": null,
           "layout": "2 místnosti"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4390000,
+          "area": 47,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-iv-ptacka/3078737996",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": null,
+          "layout": "2 místnosti"
         }
       ],
       "priority_basis": "Priorita technické a právní prověrky; bez podloženého rozpočtu a prodejní ceny není potvrzena ziskovost.",
-      "last_attempt_at": "2026-12-19"
+      "last_attempt_at": "2026-12-20"
     },
     {
       "address": null,
@@ -14724,8 +15096,8 @@
       "land_area_m2": 706,
       "floors": 2,
       "floor": null,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-22",
       "baseline": false,
       "verified": true,
@@ -15102,6 +15474,18 @@
           "condition": "Po rekonstrukci 2022 dle inzerenta",
           "ownership": null,
           "layout": "4+1 a 1+1 dle inzerátu"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 9000000,
+          "area": 122,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-ii-bratri-bendu/3758125132",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci 2022 dle inzerenta",
+          "ownership": null,
+          "layout": "4+1 a 1+1 dle inzerátu"
         }
       ]
     },
@@ -15111,8 +15495,8 @@
       "land_area_m2": 391,
       "floors": 2,
       "floor": null,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-22",
       "baseline": false,
       "verified": true,
@@ -15488,6 +15872,18 @@
           "condition": "Po rekonstrukci 2020 dle inzerenta",
           "ownership": null,
           "layout": "4+1 a 2+1 dle inzerátu"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 14990000,
+          "area": 290,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-ii-sirotkova/2895712332",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci 2020 dle inzerenta",
+          "ownership": null,
+          "layout": "4+1 a 2+1 dle inzerátu"
         }
       ],
       "alternate_urls": [
@@ -15499,8 +15895,8 @@
       "ownership": null,
       "land_area_m2": 881,
       "floor": null,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-15",
       "baseline": false,
       "status": "active",
@@ -15940,6 +16336,18 @@
           "condition": "Velmi dobrý dle inzerátu, kolaudace 2014",
           "ownership": null,
           "layout": "2 × 2+kk a 2 × 3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 20990000,
+          "area": 393,
+          "url": "https://www.sreality.cz/detail/prodej/dum/vicegeneracni-dum/benatky-nad-jizerou-benatky-nad-jizerou-i-nad-vinicemi/460026700",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Velmi dobrý dle inzerátu, kolaudace 2014",
+          "ownership": null,
+          "layout": "2 × 2+kk a 2 × 3+1"
         }
       ]
     },
@@ -15964,8 +16372,8 @@
       "price_per_m2_czk": 96702,
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-iii-vychodni/3195822156",
       "source": "Sreality / NEXT REALITY HORIZONT",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": false,
@@ -16168,6 +16576,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6450000,
+          "area": 66.7,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-iii-vychodni/3195822156",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     },
@@ -16192,7 +16612,7 @@
       "price_per_m2_czk": 63861,
       "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-tr-vaclava-klementa/398590028",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "detail_verified": true,
       "photos_verified": true,
@@ -16574,6 +16994,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Družstevní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6450000,
+          "area": 101,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-tr-vaclava-klementa/398590028",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Družstevní",
+          "layout": "4+1"
         }
       ],
       "first_seen_at": "2026-11-01",
@@ -16586,7 +17018,7 @@
       "notes": "Družstevní byt; dvě koupelny a WC. Rozdělení na 3+1 a 1+kk jen návrh prodejce, povolení ani souhlas družstva nedoložen. Anuita 28 000, převody 15 000 + 6 000 Kč. Ověřit čistou plochu. Cena 6 950 000 Kč potvrzena živě na přímém detailu RE/MAX a v detailu Sreality, shodná zakázka 320-NP00404. Anuita a uvedené převodní poplatky jsou další náklady. 24. 11. místo 6 950 000 Kč Cena na vyžádání, nejde o číselné zlevnění. Načtená kopie RE/MAX stejné zakázky je stará tři týdny a uvádí 7,45 mil. Kč; tento rozpor není potvrzené zdražení. Aktuální cena zůstává null. 6.12.2026 obnoveno stejné ID z archivu: přímý Sreality opakovaně uvádí aktuální celkovou cenu 6 450 000 Kč, družstevní vlastnictví, anuitu 28 000 Kč a převodní poplatky 15 000/6 000 Kč. Rozdělení bytu jen návrh, bez ověřeného souhlasu družstva. Historická cena 6,95 mil. Kč není poslední denní číselná cena (naposledy cena na dotaz), proto nepočítáno jako denní zlevnění.",
       "priority": 39,
       "priority_basis": "Pořadí k technické a právní prověrce; bez doložených rekonstrukčních nákladů a prodejní ceny není ziskovost potvrzena.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "status": "active",
       "alternate_urls": [
         "https://www.remax-czech.cz/reality/detail/447897/prodej-bytu-4-1-v-druzstevnim-vlastnictvi-101-m2-mlada-boleslav"
@@ -16621,8 +17053,8 @@
       "price_per_m2_czk": 120968,
       "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-i-tyrsova/966225996",
       "source": "Sreality / Bc. Šimon Jelínek",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-07",
       "baseline": false,
       "verified": true,
@@ -16804,6 +17236,18 @@
           "condition": "Po rekonstrukci",
           "ownership": null,
           "layout": "5 a více pokojů"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 15000000,
+          "area": 124,
+          "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-i-tyrsova/966225996",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": null,
+          "layout": "5 a více pokojů"
         }
       ]
     },
@@ -16832,8 +17276,8 @@
       "alternate_urls": [
         "https://reality.bazos.cz/inzerat/227240962/prodej-rodinneho-domu-98-m.php"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-16",
       "baseline": false,
       "verified": true,
@@ -16905,6 +17349,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": null
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8740000,
+          "area": 98,
+          "url": "https://www.reality-mlada-boleslav.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/mlada-boleslav-iv/mmreality-prodej-rodinneho-domu-98-m2-ptacka-3967213.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": null
         }
       ]
     },
@@ -16916,8 +17372,8 @@
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-namesti-miru/3388432460",
       "first_seen_at": "2026-12-10",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "property_id": "unverified-lead-sreality-3388432460",
       "street": "náměstí Míru",
@@ -16988,6 +17444,80 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6290000,
+          "area": 75,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-namesti-miru/3388432460",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        }
+      ]
+    },
+    {
+      "id": "sreality-692736076",
+      "property_id": "sreality-692736076",
+      "name": "Byt 3+1 se zasklenou lodžií, Jana Palacha",
+      "city": "Mladá Boleslav",
+      "district": "Mladá Boleslav II",
+      "street": "Jana Palacha",
+      "address": null,
+      "location": "Mladá Boleslav II – Jana Palacha",
+      "type": "Byt 3+1",
+      "layout": "3+1",
+      "condition": "Udržovaný",
+      "ownership": "Osobní",
+      "area": 74,
+      "total_area_m2": 80,
+      "land_area_m2": null,
+      "floor": 2,
+      "floors": 12,
+      "price": 5990000,
+      "purchase": 5990000,
+      "price_per_m2_czk": 80946,
+      "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076",
+      "source": "Sreality / Reality Direct",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
+      "first_seen_at": "2026-12-20",
+      "first_detail_verified_at": "2026-12-20",
+      "baseline": false,
+      "verified": true,
+      "detail_verified": true,
+      "verification_status": "detail_verified",
+      "linkType": "detail-overen",
+      "photos_verified": false,
+      "recommended": false,
+      "status": "active",
+      "main_photo_url": null,
+      "renovation": null,
+      "other": null,
+      "resale": null,
+      "reserve": 15,
+      "analysisStatus": "nevyhodnoceno",
+      "priority": 51,
+      "priority_basis": "Srovnávací udržovaný byt; nižší priorita než původní byty k rekonstrukci. Kupní cena bez doložených dalších nákladů a prodejního ocenění neprokazuje výhodnost.",
+      "alternate_urls": [
+        "https://realitydirect.cz/katalog-realit/prodej-bytu-3-1-se-zasklenou-lodzii-mlada-boleslav"
+      ],
+      "notes": "Zakázka419, Jiří Dvořák/Reality Direct. Shodný vlastní detail a Sreality potvrzují dispozici, cenu5 990 000Kč, 2.NP ze12, užitných74m² a celkových80m². Rozdíl6m² odpovídá lodžii4m² a sklepu2m² zeSreality. Osobní vlastnictví výslovně v parametrechSreality, na vlastním webu nevyplněno. Byt prošel úpravami, zděné jádro, plastová okna, zasklená lodžie; kompletní rekonstrukce není doložena, klasifikace Udržovaný. Zveřejněna pouze ulice, č.p. nezjištěno. Inzerent výslovně uvádí fotografie upravenéAI; snímky vizuálně neověřeny. EReality náhledc758d347eed2140e uvádí celkových80m² a stejný text/makléře/cenu, není další samostatný byt. Od ostatních3+1 JanaPalacha se liší zakázkou419 a2.NP (ostatní3./4./7./11.NP); nejde o jejich změnu ceny. První skutečný záchyt20.12.2026, portál uvádí vložení16.12., které není datem našeho prvního pozorování.",
+      "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5990000,
+          "area": 74,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     }
@@ -25351,6 +25881,341 @@
         "https://realitnitrh.e15.cz/prodej-komercni-nemovitosti-mlada-boleslav-okres-mlada-boleslav-kancelarska-budova-se-skladovou-halou-a-parkovanim-v-centru-mlade-boleslavi-214468"
       ],
       "notes": "Konkrétní zavedené přímé detaily otevřeny, pouze tento výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Sreality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3172192332",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-iii-kordinu/1451389004",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1311268940",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-cejetice-gorkeho/333923148",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-bakov-nad-jizerou-cechova/4006244428",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-cejeticky-dlouha/3404267596",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mnichovo-hradiste-mnichovo-hradiste-arnoldova/507646796",
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2068168780",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-s-k-neumanna/3218584396",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-jaselska/3545252684",
+        "https://www.ersreality.cz/prodej-rodinneho-domu-mnichovo-hradiste-okres-mlada-boleslav-prodej-rodinneho-domu-200-m2-mnichovo-hradiste-centrum-651",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-s-k-neumanna/4008968268",
+        "https://www.sreality.cz/detail/prodej/byt/4%2B1/benatky-nad-jizerou-benatky-nad-jizerou-ii-platanova/3408203852",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/bakov-nad-jizerou-mala-bela-/1284137036",
+        "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/2295341132",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mnichovo-hradiste-mnichovo-hradiste-/2911051852",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-iv-ptacka/3078737996",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-ii-bratri-bendu/3758125132",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/mlada-boleslav-mlada-boleslav-ii-sirotkova/2895712332",
+        "https://www.sreality.cz/detail/prodej/dum/vicegeneracni-dum/benatky-nad-jizerou-benatky-nad-jizerou-i-nad-vinicemi/460026700",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-iii-vychodni/3195822156",
+        "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-tr-vaclava-klementa/398590028",
+        "https://www.sreality.cz/detail/prodej/dum/rodinny/benatky-nad-jizerou-benatky-nad-jizerou-i-tyrsova/966225996",
+        "https://www.sreality.cz/detail/prodej/komercni/ubytovani/brezina-brezina-/125358156",
+        "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/mlada-boleslav-mlada-boleslav-i-prazska-brana/1782514508",
+        "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/benatky-nad-jizerou-benatky-nad-jizerou-i-husovo-namesti/2836426828",
+        "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/zercice-zercice-/3751284812",
+        "https://buresreality.cz/zemedelska-usedlost-s-investicnim-potencialem-horni-cetno",
+        "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/kropacova-vrutice-kropacova-vrutice-/354067276",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/226889804",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/588451916",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2475896908",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2723987532",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-bakov-nad-jizerou-druzstevni/2566651980",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-zizkova/134918220",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mnichovo-hradiste-mnichovo-hradiste-v-cestkach/2565690956",
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3277377612",
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-krouskeho/1970679884",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/benatky-nad-jizerou-benatky-nad-jizerou-i-drazicka/369213516",
+        "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-iii-jicinska/2728714316",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-buda-/556281932",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/3709870156",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-sadova/3734594380",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-nerudova/4180148300",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-i-zelezna/680140876",
+        "https://www.sreality.cz/detail/prodej/byt/4%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/3327508556",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/370344012",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-i-starofarni/4267184204",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/3950841932",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-laurinova/1932558412",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2982899788",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/2510254156",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/2346459212",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-prazska/2123628620",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/2213027916",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/3469221964",
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mlada-boleslav-mlada-boleslav-ii-17-listopadu/3402506316",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/160395340",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-trida-t-g-masaryka/2282909772",
+        "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-na-radouci/2590994508",
+        "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-ii-na-radouci/1749483596",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-jilemnickeho/1785356364",
+        "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mlada-boleslav-mlada-boleslav-ii-17-listopadu/840458316",
+        "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1718808652",
+        "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-namesti-miru/3388432460",
+        "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076"
+      ],
+      "notes": "Sledované konkrétní detaily čitelné; možné starší kopie. Nově ověřen3+1 JanaPalacha692736076, zakázka419,5,99mil.Kč; totožnost s RealityDirect potvrzena. Ostatní sledované ceny beze změny. Vyhledané starší Lidická/VítaNejedlého neobnoveny pouze z úryvků. Výběr ze čtyř měst, ne celý katalog."
+    },
+    {
+      "source": "Bezrealitky",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.bezrealitky.cz/nemovitosti-byty-domy/1086120-nabidka-prodej-bytu-na-radouci-mlada-boleslav"
+      ],
+      "notes": "Sledovaný NaRadouči1086120 čitelný; podmíněná cena mimo statistiky. Dříve archivovanáLidická dnes znovu neověřena, staré checked_at zachováno; úryvky partnerských výsledků neprokazují návrat nabídky."
+    },
+    {
+      "source": "Reality iDNES",
+      "checked_at": "2026-12-20",
+      "status": "unavailable",
+      "checked_urls": [
+        "https://reality.idnes.cz/detail/prodej/dum/mlada-boleslav-gorkeho/69cba79c13a9201ea4063e16/"
+      ],
+      "notes": "PřímýGorkého nepřístupný v nástroji, HTTPkód nezjištěn. Náhled nového3+1 na eReality nenahrazuje detailiDNES; byt ověřen přesSreality a vlastníRealityDirect. Vlastní aktuální inventářiDNES nepotvrzen."
+    },
+    {
+      "source": "RealityMIX",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://realitymix.cz/detail/mlada-boleslav/prodej-byty-2-kk-43-m2-u-stadionu-969-mlada-boleslav-ii-29301-mlada-boleslav-mlada-boleslav-i-8739707.html",
+        "https://realitymix.cz/detail/mlada-boleslav/prodej-bytu-2-1-s-balkonem-po-rekonstrukci-mlada-boleslav-ul-zizkova-8779039.html"
+      ],
+      "notes": "Dva sledované přímé detaily čitelné; Žižkova nadále výslovně rezervována, mimo statistiky. Ne celý katalog."
+    },
+    {
+      "source": "Reality.cz",
+      "checked_at": "2026-12-20",
+      "status": "unavailable",
+      "checked_urls": [
+        "https://www.reality.cz/prodej/okres-Mlada-Boleslav/"
+      ],
+      "notes": "Okresní výpis nepřístupný v nástroji; HTTPkód nezjištěn, aktuální vlastní nabídky nepotvrzeny."
+    },
+    {
+      "source": "RE/MAX",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.remax-czech.cz/reality/detail/444616/prodej-jinych-prostor-skalsko",
+        "https://www.remax-czech.cz/reality/detail/425520/prodej-jinych-prostor-lustenice"
+      ],
+      "notes": "Sledované vlastní Skalsko444616 aLuštěnice425520 čitelné; projektované výměry a dokumentace nezávisle neověřeny. U Cukrovaru dnes znovu neověřeno, jeho staré datum a nejasná identita ponechány."
+    },
+    {
+      "source": "M&M Reality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.reality-mlada-boleslav.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/mlada-boleslav-iv/mmreality-prodej-rodinneho-domu-98-m2-ptacka-3967213.html",
+        "https://www.mmreality.cz/nemovitosti/904019/",
+        "https://www.mmreality.cz/nemovitosti/956976/",
+        "https://www.mmreality.cz/nemovitosti/959030/"
+      ],
+      "notes": "Sledované přímé904019,956976 a959030 čitelné; první dvě ceny na dotaz. Dříve archivované950094 aPříčná dnes znovu neověřeny, staréchecked_at zachováno. Ne celý katalog."
+    },
+    {
+      "source": "CENTURY 21",
+      "checked_at": "2026-12-20",
+      "status": "unavailable",
+      "checked_urls": [
+        "https://www.century21.cz/"
+      ],
+      "notes": "Vlastní úvod nepřístupný v nástroji, HTTPkód nezjištěn. Partnerské nabídky nejsou ověřením vlastního katalogu."
+    },
+    {
+      "source": "Bidli",
+      "checked_at": "2026-12-20",
+      "status": "listing_only",
+      "checked_urls": [
+        "https://www.bidli.cz/reality-chci-koupit",
+        "https://www.bidli.cz/chci-koupit/detail/prodej-bytu-31-75-m178-mlada-boleslav-centrum-ul-jaselska/230785"
+      ],
+      "notes": "Katalog dostupný. Konkrétní230785 opět nepřístupný v nástroji bez známéhoHTTPkódu; bez nového ověřeného místního detailu."
+    },
+    {
+      "source": "Bazoš",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://reality.bazos.cz/inzerat/225685993/rodinny-dum-k-rekonstrukci-270-m-pozemek-372-m.php",
+        "https://reality.bazos.cz/inzerat/225700394/mlada-boleslav-debr-prodej-rd-41-162-m2-garaz-okr-m.php"
+      ],
+      "notes": "Sledované konkrétníKominické schody aDebř čitelné, ceny stejné. Související reklamy nepřenášeny na původní nabídky; výběr, ne celý katalog."
+    },
+    {
+      "source": "Dumrealit.cz",
+      "checked_at": "2026-12-20",
+      "status": "listing_only",
+      "checked_urls": [
+        "https://www.dumrealit.cz/nemovitosti/"
+      ],
+      "notes": "Obecný výpis čitelný z dnešní kopie; mísí pronájmy a lokality, žádný nový místní detail ověřen."
+    },
+    {
+      "source": "eReality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.ereality.cz/prodej/byty/mlada-boleslav",
+        "https://www.ereality.cz/detail/prodej-bytu-3-1-80-m%C2%B2/c758d347eed2140e"
+      ],
+      "notes": "Okresní výpis i náhledc758d347eed2140e dostupné. Náhled odkazuje na iDNES a uvádí celkových80m²; podrobnějšíSreality a vlastníRealityDirect uvádí74m² užitných plus příslušenství. Jediný byt, ne dva. Portálové počty a medián nepoužity jako ověřený tržní vzorek."
+    },
+    {
+      "source": "ERS",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.ersreality.cz/prodej-rodinneho-domu-mnichovo-hradiste-okres-mlada-boleslav-prodej-rodinneho-domu-200-m2-mnichovo-hradiste-centrum-651"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Bureš Reality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://buresreality.cz/zemedelska-usedlost-s-investicnim-potencialem-horni-cetno"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "ConRe",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.conre.cz/prodej-cinzovniho-domu-mnichovo-hradiste-okres-mlada-boleslav-prodej-bytoveho-domu-289-m2-mnichovo-hradiste-98"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "FRS MB",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.frsmb.cz/prodej-bytu-3-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-3-1-l-71-m2-jana-palacha-mlada-boleslav-ii-443",
+        "https://www.frsmb.cz/prodej-bytu-1-kk-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-1-kk-38-m2-mlada-boleslav-437"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Reality Direct",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://realitydirect.cz/katalog-realit/prodej-bytu-3-kk-po-celkove-rekonstrukci-dukelska-ulice-mlada-boleslav",
+        "https://realitydirect.cz/katalog-realit/prodej-bytu-3-1-se-zasklenou-lodzii-mlada-boleslav",
+        "https://realitydirect.cz/katalog-realit-kategorie/byty"
+      ],
+      "notes": "SledovanáDukelská dostupná. Nový vlastní detail zakázky419 čitelný5,99mil.Kč,74m² užitných/80m²celkem; spojen seSreality692736076 podle zakázky, makléře, ceny, textu a ploch. Fotografie výslovněAI upravené, vizuálně neověřeny."
+    },
+    {
+      "source": "ANDI Reality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://andireality.cz/prodej-jana-palacha/"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Dodo Reality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://dodo-reality.cz/prodej-penzion-mukarov"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "eDO Reality",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://nemovitosti.edoreality.cz/reality/prodej-bytu-1-kk-pod-borkem-mlada-boleslav-4401/",
+        "https://www.nemovitosti.edoreality.cz/reality/prodej-bytu-1-1-v-ov-v-mlade-boleslavi-17-listopadu-4296/"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "NEXT REALITY",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.nextreality.cz/detail/120080/prodej-rodinneho-domu-147-m",
+        "https://www.nextreality.cz/detail/116136/prodej-komercniho-objektu-cinzovni-dum-861-m",
+        "https://www.nextreality.cz/detail/120859/prodej-bytu-2-1-50-m"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "REALT",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://realt.cz/prodej-byt-2-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-iii-s-k-neumanna-880-2-64-m2-2122606",
+        "https://realt.cz/prodej-byt-3-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-ii-82-m2-2139453",
+        "https://realt.cz/prodej-byt-2-kk-stredocesky-kraj-benatky-nad-jizerou-40-m2-2329696"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Vendula Snížková",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Reality Mladá Boleslav",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.reality-mlada-boleslav.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/mlada-boleslav-iv/mmreality-prodej-rodinneho-domu-98-m2-ptacka-3967213.html"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "ČESKÉREALITY",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.ceskereality.cz/prodej/rodinne-domy/rodinne-domy/benatky-nad-jizerou/prodej-rodinneho-domu-186-m2-prazska-3930799.html",
+        "https://www.ceskereality.cz/prodej/byty/byty-2-1/mlada-boleslav/prodej-bytu-2-1-68-m2-dukelska-3910738.html",
+        "https://stredo.ceskereality.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/prodej-rodinneho-domu-219-m2-regnerova-3829232.html",
+        "https://jiho.ceskereality.cz/index.php/prodej/byty/byty-2-kk/mlada-boleslav/prodej-bytu-2-kk-43-m2-jana-palacha-3872227.html",
+        "https://www.ceskereality.cz/prodej/byty/byty-3-kk/benatky-nad-jizerou/prodej-bytu-3-kk-65-m2-3933543.html",
+        "https://vychodo.ceskereality.cz/index.php/prodej/byty/byty-2-1/mlada-boleslav/prodej-bytu-2-1-66-m2-erbenova-3921576.html",
+        "https://www.ceskereality.cz/prodej/byty/byty-2-kk/benatky-nad-jizerou/prodej-bytu-2-kk-59-m2-prazska-3909322.html"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "Videobydleni.cz",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://www.videobydleni.cz/detail/4423741/prodej-rodinneho-domu-havlickova-mlada-boleslav-mlada-boleslav-ii-havlickova-290m2",
+        "https://www.videobydleni.cz/detail/4415875/prodej-cinzovniho-domu-mlada-boleslav-mlada-boleslav-iv-tovacovskeho-360m2",
+        "https://www.videobydleni.cz/detail/4419277/prodej-bytu-2-1-mlada-boleslav-mlada-boleslav-ii-palackeho-53m2"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
+    },
+    {
+      "source": "RealitníTrh.cz",
+      "checked_at": "2026-12-20",
+      "status": "partial",
+      "checked_urls": [
+        "https://realitnitrh.e15.cz/prodej-komercni-nemovitosti-mlada-boleslav-okres-mlada-boleslav-kancelarska-budova-se-skladovou-halou-a-parkovanim-v-centru-mlade-boleslavi-214468"
+      ],
+      "notes": "Zavedené konkrétní přímé detaily čitelné, pouze uvedený výběr. Možné starší kopie; fotografie, právní a stavební dokumenty nezávisle neověřeny. Rezervace a ceny na dotaz mimo statistiky; ne celý katalog."
     }
   ],
   "excluded": [
@@ -25815,13 +26680,13 @@
       "first_seen_at": "2026-12-18",
       "baseline": false,
       "checked_at": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "verified": false,
       "detail_verified": false,
       "photos_verified": false,
       "recommended": false,
       "status": "unconfirmed",
-      "reason": "Vlastní projekt nabízí různé jednotky. KonkrétníBidli230785 a230786 nepřístupné, HTTPkód nezjištěn.8,88mil.Kč na projektové stránce se vztahuje k5+1/160m², nepřeneseno na3+1 ani celý dům. Žádné ověřené cenové pozorování; nejde o dalšíbyt v porovnání. 19.12.2026 konkrétní Bidli230785 opět nepřístupný v nástroji, HTTP kód nezjištěn. Bez nového ověření ceny či identity."
+      "reason": "Vlastní projekt nabízí různé jednotky. KonkrétníBidli230785 a230786 nepřístupné, HTTPkód nezjištěn.8,88mil.Kč na projektové stránce se vztahuje k5+1/160m², nepřeneseno na3+1 ani celý dům. Žádné ověřené cenové pozorování; nejde o dalšíbyt v porovnání. 19.12.2026 konkrétní Bidli230785 opět nepřístupný v nástroji, HTTP kód nezjištěn. Bez nového ověření ceny či identity. 20.12.2026 konkrétníBidli230785 znovu nepřístupný v nástroji, HTTPkód nezjištěn."
     }
   ],
   "historical_comparison": {
@@ -26209,12 +27074,12 @@
     ],
     "prior_file_id": "libfile_5229a5071e488191aaaa226537880777",
     "latest_run": {
-      "checked_at": "2026-12-19",
-      "new_investment_properties": 0,
-      "new_items": 0,
+      "checked_at": "2026-12-20",
+      "new_investment_properties": 1,
+      "new_items": 1,
       "new_additional_objects": 0,
-      "new_comparables": 0,
-      "new_unique_properties": 0,
+      "new_comparables": 1,
+      "new_unique_properties": 1,
       "restored_items": 0,
       "restored_comparables": 0,
       "price_changes": 0,
@@ -26223,11 +27088,11 @@
       "additional_object_price_changes": 0,
       "unique_properties_with_price_changes": 0,
       "new_reservations": 0,
-      "unconfirmed_items": 1,
-      "unconfirmed_comparables": 1,
-      "comparable_observations_added": 70,
+      "unconfirmed_items": 0,
+      "unconfirmed_comparables": 0,
+      "comparable_observations_added": 71,
       "new_unresolved_candidates": 0,
-      "note": "Kontrola 19. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 potvrzených změn cen. Lidická1049644 v Mnichově Hradišti opakovaně výslovně již není v nabídce; přesunuta do archivu s posledním checked_at18.12., prodej nedoložen. Přidáno70 srovnávacích pozorování. Způsobilý vzorek28→27 vyřazením Lidické, nikoli pohybem cen.39 hlavních nabídek,15 dalších objektů odděleně,108 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz, C21 a eReality nepřístupné v nástroji bez známého HTTP kódu; Bidli aDumrealit jen katalog, konkrétníBidli230785 nepřístupný. Možné starší kopie, fotografie vizuálně neověřeny; úplnost trhu a ziskovost nepotvrzeny."
+      "note": "Kontrola 20. 12. 2026: 1 nově ověřený unikátní byt 3+1 Jana Palacha, Mladá Boleslav II, zakázka419 / Sreality692736076, 74m² za5 990 000Kč. Vlastní RealityDirect a Sreality potvrzují totožnost; eReality80m² uvádí celkovou plochu včetně příslušenství, nikoli další byt. Stav Udržovaný, fotografie inzerent označuje jakoAI upravené. 0 potvrzených změn cen stejných sledovaných nemovitostí. Přidáno71 srovnávacích pozorování, vzorek27→28 novým bytem, nikoli pohybem trhu.40 hlavních nabídek,15 dalších objektů odděleně,109 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz aC21 nepřístupné v nástroji bez známéhoHTTPkódu; Bidli/Dumrealit jen katalog, konkrétníBidli230785 nepřístupný. eReality dnes dostupné. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny."
     },
     "price_conflicts": [
       {
@@ -26837,7 +27702,7 @@
       "ownership": "Osobní",
       "url": "https://jiho.ceskereality.cz/index.php/prodej/byty/byty-2-kk/mlada-boleslav/prodej-bytu-2-kk-43-m2-jana-palacha-3872227.html",
       "source": "ČESKÉREALITY",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Titulek a parametr 43 m², text 45 m². Fotografie obsahují vizualizaci. Dne 18. 11. Sreality HTTP 404. Dva alternativní přímé detaily za 4,49 mil. Kč se stejným udržovaným původním bytem. Cenový vzorek zůstává bez tohoto bytu kvůli výměře v původních verzích.",
@@ -27359,10 +28224,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4490000,
+          "area": 43,
+          "url": "https://jiho.ceskereality.cz/index.php/prodej/byty/byty-2-kk/mlada-boleslav/prodej-bytu-2-kk-43-m2-jana-palacha-3872227.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-jana-palacha/2197606476"
       ],
@@ -27384,7 +28261,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Detail obnoven po prvním 404, opakovaně načten za 4 590 000 Kč. Jiná zakázka a popis než pronajatý byt 3709870156.",
@@ -27866,10 +28743,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4590000,
+          "area": 40,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price_per_m2_czk": 114750,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4590000,
       "purchase": 4590000
     },
@@ -27887,7 +28776,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/226889804",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Rekonstrukce bytu 2020 podle inzerátu. 6.11.2026 opakovaně načtena celková cena 6 690 000 Kč, původních 6 990 000 Kč přeškrtnuto. Přesný okamžik změny neznámý.",
@@ -28409,10 +29298,22 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6690000,
+          "area": 84,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/226889804",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": 79643,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 6690000,
       "purchase": 6690000
     },
@@ -28430,7 +29331,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/588451916",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Dne 1. 11. zjištěno věcné břemeno, cena nezměněna; původní dispozice 2+1 upravena na 3+1. 25. 11. stejný detail nově 3 675 000 Kč, proti 3 975 000 Kč pokles 300 000 Kč. Osobní služebnost nadále výslovně uvedena, mimo statistiky.",
@@ -28952,10 +29853,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3675000,
+          "area": 66,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/588451916",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 3675000,
       "purchase": 3675000
     },
@@ -29101,7 +30014,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2475896908",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Parametr užitné plochy 80 m²; balkon uváděn zvlášť. 3.11. obnoven otevřený detail a cena 6,3 mil. Kč, předchozí neúspěšné pokusy zachovány.",
@@ -29607,9 +30520,21 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6300000,
+          "area": 80,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2475896908",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price_per_m2_czk": 78750,
       "attempts": [
         {
@@ -29635,7 +30560,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2723987532",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Čtyři lodžie. Ověřit užitnou plochu bez lodžií.",
@@ -30157,10 +31082,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5790000,
+          "area": 79,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2723987532",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 5790000,
       "purchase": 5790000
     },
@@ -30178,7 +31115,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-bakov-nad-jizerou-druzstevni/2566651980",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Byt rekonstruován 2019 podle inzerátu. Detail místní RK N316 potvrzuje identitu, cenu a rekonstrukci bytu 2019; nejde o další byt. 12.12.2026 vlastní web Ilony Bilikové N316 potvrzuje 3+1, Družstevní, 59m², rekonstrukci bytu2019, osobní vlastnictví, 2.NP ze3 a5 850 000 Kč. Stejná nabídka, nikoli nový byt.",
@@ -30700,13 +31637,25 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5850000,
+          "area": 59,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-bakov-nad-jizerou-druzstevni/2566651980",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": 99153,
       "alternate_urls": [
         "https://www.realitybilikova.cz/detail/prodej-bytu-31-bakov-nad-jizerou/316.htm"
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 5850000,
       "purchase": 5850000
     },
@@ -30724,7 +31673,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-zizkova/134918220",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "58 m² bez lodžie; parkování v ceně; text uvádí kolaudaci 2024, parametr 2023. 2.12. Sreality HTTP 404. Totožnost alternativního přímého ESO potvrzena shodou ulice, dispozice 2+kk, 58 m² + 6 m² lodžie, posledního patra, orientace a popisu. Parametr sklepa 2 m² versus text 3 m² ponechán jako rozpor příslušenství; čistá plocha bytu 58 m² se nemění.",
@@ -31246,10 +32195,22 @@
           "condition": "Novostavba",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6290000,
+          "area": 58,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-zizkova/134918220",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Novostavba",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price_per_m2_czk": 108448,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 6290000,
       "purchase": 6290000,
       "alternate_urls": [
@@ -31787,7 +32748,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-jaselska/3545252684",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Text 67,19 m² podlahové, titulek a parametr užitné plochy 72 m².",
@@ -32309,10 +33270,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4990000,
+          "area": 67.19,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-jaselska/3545252684",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4990000,
       "purchase": 4990000
     },
@@ -32330,7 +33303,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mnichovo-hradiste-mnichovo-hradiste-v-cestkach/2565690956",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Projekt ve výstavbě; reklama financování obsahuje staré datum. Dostupnost konkrétní jednotky ověřit.",
@@ -32852,10 +33825,22 @@
           "condition": "Novostavba",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5300000,
+          "area": 54,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mnichovo-hradiste-mnichovo-hradiste-v-cestkach/2565690956",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Novostavba",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price_per_m2_czk": 98148,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 5300000,
       "purchase": 5300000
     },
@@ -32873,7 +33858,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3277377612",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Cena podmíněna koupí bez hypotéky. 20. 11. stejný detail nyní uvádí 2 500 000 Kč, 95 m² a nutnou rekonstrukci. Odhad prodávajícího 0,5–1,5 mil. Kč není odborný rozpočet. Jiný vyhledaný Bazoš uvádí 3+1 / 86 m² / 2,75 mil. Kč, totožnost nedoložena a nesloučena.",
@@ -33395,10 +34380,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 2500000,
+          "area": 95,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3277377612",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 2500000,
       "purchase": 2500000
     },
@@ -33416,7 +34413,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "Historický dům; ověřit památkové podmínky.",
@@ -33938,10 +34935,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3495000,
+          "area": 62,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price_per_m2_czk": 56371,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "related_offer_ids": [
         "next-N118604"
       ],
@@ -33962,7 +34971,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-krouskeho/1970679884",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "note": "73,2 m² v textu, titulek zaokrouhlen 73; sklep navíc.",
@@ -34484,10 +35493,22 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5790000,
+          "area": 73.2,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-krouskeho/1970679884",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price_per_m2_czk": 79098,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 5790000,
       "purchase": 5790000
     },
@@ -34505,7 +35526,7 @@
       "ownership": "Osobní",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/benatky-nad-jizerou-benatky-nad-jizerou-i-drazicka/369213516",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "reserved",
       "note": "Závazná rezervace.",
@@ -35027,10 +36048,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4390000,
+          "area": 55,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/benatky-nad-jizerou-benatky-nad-jizerou-i-drazicka/369213516",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4390000,
       "purchase": 4390000
     },
@@ -36016,7 +37049,7 @@
       "ownership": "Osobní",
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "observations": [
@@ -36548,9 +37581,21 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4690000,
+          "area": 69.14,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "exclude_reason": null,
       "price_per_m2_czk": 67833,
       "attempts": [
@@ -36575,7 +37620,7 @@
     {
       "id": "sreality-398590028",
       "property_id": "sreality-398590028",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": "Družstevní cena bez anuity 28 000 Kč a převodních poplatků; čistá plocha bez příslušenství nejasná (užitná 101 m², celková 103 m²). Znovu zveřejněná číselná cena 6,45 mil. Kč, nikoli nová nemovitost.",
@@ -37102,10 +38147,22 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Družstevní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6450000,
+          "area": 101,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-tr-vaclava-klementa/398590028",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Družstevní",
+          "layout": "4+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://www.remax-czech.cz/reality/detail/447897/prodej-bytu-4-1-v-druzstevnim-vlastnictvi-101-m2-mlada-boleslav"
       ],
@@ -37546,7 +38603,7 @@
     {
       "id": "realitydirect-381",
       "property_id": "realitydirect-381",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": null,
@@ -38073,11 +39130,23 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5890000,
+          "area": 60,
+          "url": "https://realitydirect.cz/katalog-realit/prodej-bytu-3-kk-po-celkove-rekonstrukci-dukelska-ulice-mlada-boleslav",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price_per_m2_czk": 98167,
       "note": " 3.11. podrobné parametry: užitná plocha 60 m² a sklep 20 m²; tabulka celková plocha 80 m² může zahrnovat sklep, vlastnictví nezjištěno. 26. 11. shodná zakázka 381, makléř, dispozice a členění 60+20 m² potvrzeny na přímém Sreality 341127244, kde je výslovně osobní vlastnictví. Kopie načtena se starším datem úpravy 6.11.; nový byt nevytvářen.",
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mlada-boleslav-mlada-boleslav-ii-dukelska/341127244"
       ],
@@ -38087,7 +39156,7 @@
     {
       "id": "realitycz-CNF-990475",
       "property_id": "realitycz-CNF-990475",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": "Pronajato; neznámé podmínky nájemní smlouvy.",
@@ -38615,10 +39684,22 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "1+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4250000,
+          "area": 39,
+          "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-iii-jicinska/2728714316",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "1+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://www.reality.cz/prodej/Mlada-Boleslav/CNF-990475/?c=14",
         "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-iii-jicinska/2728714316"
@@ -38641,7 +39722,7 @@
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-buda-/556281932",
       "note": "Částečná rekonstrukce: nové rozvody, štuky. Přeškrtnutá cena 5,45 mil. je údaj portálu, nikoli námi pozorovaná změna ceny. 27.11. nový přímý detail: 5450000 Kč; změna proti 26.11. je zaznamenána odděleně od složení cenového vzorku. 13.12.2026 stejný konkrétní Sreality nově 4 950 000 Kč proti 5 450 000 Kč dne12.12.; pokles500 000Kč (9,17%). Nadále68m² v parametru a71,23m² včetně balkonu v textu, zahrada140m² a další pozemek366m² uBranžeže. Rozsah hodnotu bytu neodděluje, mimo statistiky; nejde o tržní index. Současné area_m2 opraveno na null, protože čistá plocha bez balkonu není doložena. Inzerované výměry se nezměnily; starých68m² v historii není změnou trhu. Advertised_area_m2 uchovává68m².",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-02",
@@ -39150,10 +40231,22 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4950000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-buda-/556281932",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4950000,
       "purchase": 4950000,
       "advertised_area_m2": 68,
@@ -39174,7 +40267,7 @@
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/3709870156",
       "note": "Od 809287756 se liší zakázkou, makléřem, popisem nájmu a podlažím. Načtené ceny jsou dnes shodné, identita doložena není.",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-02",
@@ -39682,10 +40775,22 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4590000,
+          "area": 40,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/3709870156",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4590000,
       "purchase": 4590000
     },
@@ -39704,7 +40809,7 @@
       "source": "ČESKÉREALITY",
       "url": "https://www.ceskereality.cz/prodej/byty/byty-3-kk/benatky-nad-jizerou/prodej-bytu-3-kk-65-m2-3933543.html",
       "note": "Zakázka 2073, elektro kotel, bojler; garáž, sklep, půda, zahradní sklad a pergola. Soukromé vlastnictví dle detailu. 2.12. přímý ČESKÉREALITY 2073 nově 6 090 000 Kč oproti posledním 6 390 000 Kč na stejném URL; starší načtená kopie Sreality 1983709260 stále 6 390 000 Kč. Novější index Sreality uvádí 6,09 mil. Kč, není samostatným ověřením detailu. Obě zdrojová pozorování uchována; cenu před jednáním potvrdit u makléře.",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-02",
@@ -40222,10 +41327,22 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6090000,
+          "area": 65,
+          "url": "https://www.ceskereality.cz/prodej/byty/byty-3-kk/benatky-nad-jizerou/prodej-bytu-3-kk-65-m2-3933543.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price_per_m2_czk": null,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 6090000,
       "purchase": 6090000,
       "alternate_urls": [
@@ -40702,7 +41819,7 @@
       "url": "https://www.videobydleni.cz/detail/4419277/prodej-bytu-2-1-mlada-boleslav-mlada-boleslav-ii-palackeho-53m2",
       "floor": null,
       "note": "Otevřený detail uvádí osobní vlastnictví, rekonstruovaný byt, plochu 53 m² a 5. patro. Balkony u místností, výtah; čistou plochu ověřit z půdorysu.",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-03",
@@ -41202,10 +42319,22 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5790000,
+          "area": 53,
+          "url": "https://www.videobydleni.cz/detail/4419277/prodej-bytu-2-1-mlada-boleslav-mlada-boleslav-ii-palackeho-53m2",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price_per_m2_czk": 109245,
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 5790000,
       "purchase": 5790000
     },
@@ -41225,7 +42354,7 @@
       "property_id": "sreality-3373338700",
       "location": "Mladá Boleslav – Erbenova",
       "source": "ČESKÉREALITY / Navrátil Reality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "price_per_m2_czk": null,
@@ -41716,9 +42845,21 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": null,
+          "area": 66,
+          "url": "https://vychodo.ceskereality.cz/index.php/prodej/byty/byty-2-1/mlada-boleslav/prodej-bytu-2-1-66-m2-erbenova-3921576.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "alternate_urls": [
         "https://navratilreality.com/PropertyDetail?id=6acf3cbd12e348aefb3b6bce",
         "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-erbenova/3373338700"
@@ -41909,7 +43050,7 @@
       "property_id": "sreality-2068168780",
       "location": "Benátky nad Jizerou – Vaněčkova",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "price_per_m2_czk": null,
@@ -42400,9 +43541,21 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4395000,
+          "area": 85.5,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2068168780",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "related_offer_ids": [
         "next-N118604"
       ],
@@ -42588,7 +43741,7 @@
       "note": "Byt jen částečně rekonstruován podle textu; parametr Po rekonstrukci nesmí vyvolat dojem nové kompletní rekonstrukce. Dům po revitalizaci. 2. NP z 3, vlastní plynový kotel, balkon 2 m². Mimo statistiky; cena z detailu, nikoli z indexu, bez tvrzení denního zdražení.",
       "property_id": "sreality-3734594380",
       "location": "Mladá Boleslav – Sadová",
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "source": "Sreality",
@@ -43072,9 +44225,21 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4650000,
+          "area": 51.2,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-sadova/3734594380",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
-      "last_attempt_at": "2026-12-19",
+      "last_attempt_at": "2026-12-20",
       "price": 4650000,
       "purchase": 4650000
     },
@@ -43557,8 +44722,8 @@
       "note": "Původní cihlový byt, 5. NP. Balkon 4 m² a sklep 2 m² zvlášť, celková plocha 68 m² versus užitná 62 m². Možnost 3+kk je tvrzení prodejce, ne ověřený projekt. Revitalizovaný je dům, nikoli byt. Měsíční výdaje 6 300 Kč dle detailu; ověřit výtah, náklady SVJ a skutečnou plochu. Výnos a rekonstrukční rozpočet nezjištěny.",
       "exclude_reason": null,
       "floor": 5,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-07",
@@ -44018,6 +45183,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 5190000,
+          "area": 62,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-s-k-neumanna/4008968268",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 5190000,
           "area": 62,
           "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-s-k-neumanna/4008968268",
@@ -44049,8 +45226,8 @@
       "note": "Celková rekonstrukce bytu, užitná 68 m², podlahová včetně příslušenství 71 m² dle parametrů, lodžie, komora a sklep. Zakázka00410. Snížená cena kvůli předání až v létě2028. Není totožné s archivním neověřeným JanaPalacha74m²bez dokladu identity.",
       "exclude_reason": "Výslovná cenová podmínka: předání bytu až v létě 2028. Nesrovnatelné s volným bytem; čistou plochu 68/71m² také doložit.",
       "floor": 4,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "first_seen_at": "2026-11-07",
@@ -44510,6 +45687,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 5490000,
+          "area": 68,
+          "url": "https://www.frsmb.cz/prodej-bytu-3-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-3-1-l-71-m2-jana-palacha-mlada-boleslav-ii-443",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 5490000,
           "area": 68,
           "url": "https://www.frsmb.cz/prodej-bytu-3-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-3-1-l-71-m2-jana-palacha-mlada-boleslav-ii-443",
@@ -44960,8 +46149,8 @@
       "status": "active",
       "first_seen_at": "2026-11-08",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "id": "sreality-4180148300",
       "property_id": "sreality-4180148300",
       "city": "Mladá Boleslav",
@@ -45433,6 +46622,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5300000,
+          "area": 51,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-nerudova/4180148300",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price": 5300000,
@@ -45443,8 +46644,8 @@
       "status": "active",
       "first_seen_at": "2026-11-03",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "id": "sreality-680140876",
       "property_id": "sreality-680140876",
       "city": "Mladá Boleslav",
@@ -45908,6 +47109,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 5490000,
+          "area": 65.1,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-i-zelezna/680140876",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 5490000,
           "area": 65.1,
           "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-i-zelezna/680140876",
@@ -46861,8 +48074,8 @@
       "status": "active",
       "first_seen_at": "2026-11-08",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "id": "sreality-3327508556",
       "property_id": "sreality-3327508556",
       "city": "Benátky nad Jizerou",
@@ -47339,6 +48552,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "4+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5625000,
+          "area": 97.2,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/3327508556",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "4+kk"
         }
       ],
       "price": 5625000,
@@ -47570,8 +48795,8 @@
       "ownership": "Osobní",
       "first_seen_at": "2026-11-09",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": "Podmíněná nabídková cena a nejednoznačná čistá plocha bez sklepa.",
@@ -48034,6 +49259,18 @@
           "condition": "Nezjištěno",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4990000,
+          "area": null,
+          "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1086120-nabidka-prodej-bytu-na-radouci-mlada-boleslav",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Nezjištěno",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "alternate_urls": [
@@ -48056,8 +49293,8 @@
       "ownership": "Družstevní",
       "first_seen_at": "2026-11-09",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": null,
@@ -48519,6 +49756,18 @@
           "condition": "Udržovaný",
           "ownership": "Družstevní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5250000,
+          "area": 59,
+          "url": "https://www.ceskereality.cz/prodej/byty/byty-2-kk/benatky-nad-jizerou/prodej-bytu-2-kk-59-m2-prazska-3909322.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Družstevní",
+          "layout": "2+kk"
         }
       ],
       "price": 5250000,
@@ -48531,8 +49780,8 @@
       "floor": 1,
       "ownership": "Osobní",
       "photos_verified": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-10",
       "baseline": false,
       "verified": true,
@@ -48985,6 +50234,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 4790000,
+          "area": 64,
+          "url": "https://realt.cz/prodej-byt-2-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-iii-s-k-neumanna-880-2-64-m2-2122606",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 4790000,
           "area": 64,
           "url": "https://realt.cz/prodej-byt-2-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-iii-s-k-neumanna-880-2-64-m2-2122606",
@@ -49710,8 +50971,8 @@
       "land_area_m2": null,
       "floors": 5,
       "floor": 2,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -50163,6 +51424,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5450000,
+          "area": 73.5,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/benatky-nad-jizerou-benatky-nad-jizerou-ii-platanova/3408203852",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "4+1"
         }
       ],
       "price": 5450000,
@@ -50174,8 +51447,8 @@
       "land_area_m2": null,
       "floors": 8,
       "floor": 7,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -50628,6 +51901,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5750000,
+          "area": 73,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3+1/mlada-boleslav-mlada-boleslav-ii-/2973331532",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "alternate_urls": [
@@ -50642,8 +51927,8 @@
       "land_area_m2": null,
       "floors": null,
       "floor": 11,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -51095,6 +52380,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5980000,
+          "area": null,
+          "url": "https://andireality.cz/prodej-jana-palacha/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "advertised_total_area_m2": 73.6,
@@ -51110,8 +52407,8 @@
       "land_area_m2": null,
       "floors": 8,
       "floor": 3,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -51564,6 +52861,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5898000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/370344012",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5898000,
@@ -51575,8 +52884,8 @@
       "land_area_m2": null,
       "floors": 3,
       "floor": 3,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -52028,6 +53337,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5990000,
+          "area": 67,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-i-starofarni/4267184204",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price": 5990000,
@@ -52039,8 +53360,8 @@
       "land_area_m2": null,
       "floors": 6,
       "floor": 5,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-11",
       "baseline": false,
       "verified": true,
@@ -52495,6 +53816,18 @@
           "condition": "Novostavba",
           "ownership": "Družstevní",
           "layout": "1+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 3072000,
+          "area": null,
+          "url": "https://www.frsmb.cz/prodej-bytu-1-kk-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-1-kk-38-m2-mlada-boleslav-437",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Novostavba",
+          "ownership": "Družstevní",
+          "layout": "1+kk"
         }
       ],
       "price": 3072000,
@@ -52511,8 +53844,8 @@
       "floor": 3,
       "floors": 3,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-12",
       "baseline": false,
       "verified": true,
@@ -52954,6 +54287,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5500000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/2295341132",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "4+1"
         }
       ],
       "price": 5500000,
@@ -52970,8 +54315,8 @@
       "floor": 4,
       "floors": null,
       "ownership": null,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-12",
       "baseline": false,
       "verified": true,
@@ -53411,6 +54756,18 @@
           "condition": "Po rekonstrukci",
           "ownership": null,
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4190000,
+          "area": 40,
+          "url": "https://realt.cz/prodej-byt-2-kk-stredocesky-kraj-benatky-nad-jizerou-40-m2-2329696",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": null,
+          "layout": "2+kk"
         }
       ],
       "price": 4190000,
@@ -53751,8 +55108,8 @@
       "floors": 3,
       "floor": 2,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -54190,6 +55547,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4490000,
+          "area": 63,
+          "url": "https://www.ceskereality.cz/prodej/byty/byty-2-1/mlada-boleslav/prodej-bytu-2-1-68-m2-dukelska-3910738.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price": 4490000,
@@ -54204,8 +55573,8 @@
       "floors": null,
       "floor": 1,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -54596,6 +55965,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6290000,
+          "area": 74.12,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/3950841932",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 6290000,
@@ -54704,8 +56085,8 @@
       "floors": 3,
       "floor": 3,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -55139,6 +56520,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5290000,
+          "area": 82.9,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-laurinova/1932558412",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5290000,
@@ -55266,8 +56659,8 @@
       "floors": 9,
       "floor": null,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -55701,6 +57094,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5595000,
+          "area": 64,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2982899788",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price": 5595000,
@@ -55715,8 +57120,8 @@
       "floors": 9,
       "floor": 6,
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-13",
       "baseline": false,
       "verified": true,
@@ -56153,6 +57558,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4890000,
+          "area": 43,
+          "url": "https://realitymix.cz/detail/mlada-boleslav/prodej-byty-2-kk-43-m2-u-stadionu-969-mlada-boleslav-ii-29301-mlada-boleslav-mlada-boleslav-i-8739707.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ],
       "price": 4890000,
@@ -56167,8 +57584,8 @@
       "land_area_m2": null,
       "floor": 4,
       "floors": 8,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-14",
       "baseline": false,
       "verified": true,
@@ -56600,6 +58017,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6150000,
+          "area": null,
+          "url": "https://realt.cz/prodej-byt-3-1-stredocesky-kraj-mlada-boleslav-mlada-boleslav-ii-82-m2-2139453",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 6150000,
@@ -56614,8 +58043,8 @@
       "land_area_m2": null,
       "floor": 7,
       "floors": 9,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-14",
       "baseline": false,
       "verified": true,
@@ -57043,6 +58472,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6280000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/2510254156",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 6280000,
@@ -57295,8 +58736,8 @@
       "land_area_m2": null,
       "floor": null,
       "floors": null,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-14",
       "baseline": false,
       "verified": true,
@@ -57728,6 +59169,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5525000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/2346459212",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5525000,
@@ -57758,8 +59211,8 @@
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/1891631180"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-14",
       "baseline": false,
       "verified": true,
@@ -58174,6 +59627,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5490000,
+          "area": null,
+          "url": "https://www.mmreality.cz/nemovitosti/959030/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5490000,
@@ -58186,8 +59651,8 @@
       "photos_verified": false,
       "first_seen_at": "2026-11-15",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "type": "Byt",
       "status": "active",
       "verified": true,
@@ -58631,6 +60096,18 @@
           "condition": "Novostavba",
           "ownership": "Družstevní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4490586,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-prazska/2123628620",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Novostavba",
+          "ownership": "Družstevní",
+          "layout": "2+kk"
         }
       ],
       "price": 4490586,
@@ -58643,8 +60120,8 @@
       "photos_verified": false,
       "first_seen_at": "2026-11-15",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "type": "Byt",
       "status": "active",
       "verified": true,
@@ -59065,14 +60542,26 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5900000,
+          "area": 81.66,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/2213027916",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5900000,
       "purchase": 5900000
     },
     {
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-16",
       "baseline": false,
       "status": "active",
@@ -59497,6 +60986,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "1+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4200000,
+          "area": 40.67,
+          "url": "https://www.nemovitosti.edoreality.cz/reality/prodej-bytu-1-1-v-ov-v-mlade-boleslavi-17-listopadu-4296/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "1+1"
         }
       ],
       "price": 4200000,
@@ -59703,8 +61204,8 @@
     {
       "first_seen_at": "2026-11-17",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "address": null,
@@ -60113,6 +61614,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5680000,
+          "area": 77,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/3469221964",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ],
       "price": 5680000,
@@ -60121,8 +61634,8 @@
     {
       "first_seen_at": "2026-11-17",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "address": null,
@@ -60533,6 +62046,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6390000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mlada-boleslav-mlada-boleslav-ii-17-listopadu/3402506316",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ],
       "price": 6390000,
@@ -60904,8 +62429,8 @@
     {
       "first_seen_at": "2026-11-18",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "address": "U Stadionu 977, Mladá Boleslav II",
@@ -61298,6 +62823,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 5540000,
+          "area": 65.13,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/160395340",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 5540000,
           "area": 65.13,
           "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/160395340",
@@ -61896,8 +63433,8 @@
       "price_per_m2_czk": null,
       "first_seen_at": "2026-11-20",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "reserved",
       "observations": [
@@ -62259,6 +63796,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": null,
+          "area": null,
+          "url": "https://www.nextreality.cz/detail/120859/prodej-bytu-2-1-50-m",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "alternate_urls": [
@@ -62295,8 +63844,8 @@
       "price_per_m2_czk": null,
       "first_seen_at": "2026-11-20",
       "baseline": false,
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "observations": [
@@ -62657,6 +64206,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4660000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-trida-t-g-masaryka/2282909772",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price": 4660000,
@@ -62676,8 +64237,8 @@
       "price_per_m2_czk": null,
       "condition": "Před rekonstrukcí",
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-22",
       "baseline": false,
       "verified": true,
@@ -63014,6 +64575,18 @@
         {
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
+          "price": 2750000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3172192332",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
           "price": 2750000,
           "area": null,
           "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mnichovo-hradiste-mnichovo-hradiste-komenskeho/3172192332",
@@ -63474,8 +65047,8 @@
       "area_m2": null,
       "ownership": "Osobní",
       "source": "Sreality",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-25",
       "baseline": false,
       "verified": true,
@@ -63784,6 +65357,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "4+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8977000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/mlada-boleslav-mlada-boleslav-na-radouci/2590994508",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "4+1"
         }
       ],
       "price": 8977000,
@@ -64001,8 +65586,8 @@
       "address": null,
       "land_area_m2": null,
       "source": "Sreality",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-26",
       "baseline": false,
       "verified": true,
@@ -64298,6 +65883,18 @@
           "condition": "Udržovaný",
           "ownership": "Osobní",
           "layout": "1+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4570000,
+          "area": 44,
+          "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-ii-na-radouci/1749483596",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "1+1"
         }
       ],
       "price": 4570000,
@@ -64327,8 +65924,8 @@
       "alternate_urls": [
         "https://realitymix.cz/detail/mlada-boleslav/prodej-bytu-2-1-57-m-8770549.html"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-27",
       "first_detail_verified_at": "2026-11-28",
       "baseline": false,
@@ -64605,6 +66202,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4990000,
+          "area": 57,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-jilemnickeho/1785356364",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "price": 4990000,
@@ -64634,8 +66243,8 @@
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/mlada-boleslav-mlada-boleslav-iii-pod-borkem/3393937484"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-29",
       "baseline": false,
       "verified": true,
@@ -64910,6 +66519,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "1+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 2990000,
+          "area": 32.7,
+          "url": "https://nemovitosti.edoreality.cz/reality/prodej-bytu-1-kk-pod-borkem-mlada-boleslav-4401/",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "1+kk"
         }
       ]
     },
@@ -65080,8 +66701,8 @@
       "price_per_m2_czk": null,
       "url": "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70",
       "source": "Vendula Snížková",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-30",
       "baseline": false,
       "verified": true,
@@ -65334,6 +66955,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": null,
+          "area": null,
+          "url": "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ],
       "first_detail_verified_at": "2026-12-01",
@@ -65377,8 +67010,8 @@
       "first_seen_at": "2026-11-30",
       "baseline": false,
       "first_detail_verified_at": "2026-12-01",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "status": "active",
       "verified": true,
       "detail_verified": true,
@@ -65614,6 +67247,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "3+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6100000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/mlada-boleslav-mlada-boleslav-ii-17-listopadu/840458316",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "3+kk"
         }
       ]
     },
@@ -65630,8 +67275,8 @@
       "purchase": 6450000,
       "condition": "Před rekonstrukcí",
       "ownership": "Osobní",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "verified": true,
       "status": "active",
       "exclude_reason": null,
@@ -65821,6 +67466,18 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "3+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6450000,
+          "area": 66.7,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-iii-vychodni/3195822156",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     },
@@ -65848,8 +67505,8 @@
       "alternate_urls": [
         "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-zizkova/1319329868"
       ],
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-07",
       "baseline": false,
       "verified": true,
@@ -66015,6 +67672,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 4390000,
+          "area": 47.82,
+          "url": "https://realitymix.cz/detail/mlada-boleslav/prodej-bytu-2-1-s-balkonem-po-rekonstrukci-mlada-boleslav-ul-zizkova-8779039.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
         }
       ]
     },
@@ -66043,8 +67712,8 @@
       "ownership": "Osobní",
       "source": "Sreality",
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1718808652",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-08",
       "baseline": false,
       "verified": true,
@@ -66196,6 +67865,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+kk"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5790000,
+          "area": 60,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1718808652",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+kk"
         }
       ]
     },
@@ -66219,8 +67900,8 @@
         "https://reality.bazos.cz/inzerat/227240962/prodej-rodinneho-domu-98-m.php"
       ],
       "source": "Reality Mladá Boleslav / M&M Reality",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-16",
       "baseline": false,
       "verified": true,
@@ -66276,6 +67957,18 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": null
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 8740000,
+          "area": null,
+          "url": "https://www.reality-mlada-boleslav.cz/prodej/rodinne-domy/rodinne-domy/mlada-boleslav/mlada-boleslav-iv/mmreality-prodej-rodinneho-domu-98-m2-ptacka-3967213.html",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": null
         }
       ]
     },
@@ -66299,8 +67992,8 @@
       "floors": 6,
       "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-namesti-miru/3388432460",
       "source": "Sreality / eDO reality",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-12-10",
       "baseline": false,
       "verified": true,
@@ -66335,15 +68028,94 @@
           "condition": "Po rekonstrukci",
           "ownership": "Osobní",
           "layout": "2+1"
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 6290000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-namesti-miru/3388432460",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Po rekonstrukci",
+          "ownership": "Osobní",
+          "layout": "2+1"
+        }
+      ]
+    },
+    {
+      "id": "sreality-692736076",
+      "property_id": "sreality-692736076",
+      "name": "Byt 3+1 se zasklenou lodžií, Jana Palacha",
+      "city": "Mladá Boleslav",
+      "district": "Mladá Boleslav II",
+      "street": "Jana Palacha",
+      "address": null,
+      "location": "Mladá Boleslav II – Jana Palacha",
+      "type": "Byt 3+1",
+      "layout": "3+1",
+      "condition": "Udržovaný",
+      "ownership": "Osobní",
+      "area": 74,
+      "total_area_m2": 80,
+      "land_area_m2": null,
+      "floor": 2,
+      "floors": 12,
+      "price": 5990000,
+      "purchase": 5990000,
+      "price_per_m2_czk": 80946,
+      "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076",
+      "source": "Sreality / Reality Direct",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
+      "first_seen_at": "2026-12-20",
+      "first_detail_verified_at": "2026-12-20",
+      "baseline": false,
+      "verified": true,
+      "detail_verified": true,
+      "verification_status": "detail_verified",
+      "linkType": "detail-overen",
+      "photos_verified": false,
+      "recommended": false,
+      "status": "active",
+      "main_photo_url": null,
+      "renovation": null,
+      "other": null,
+      "resale": null,
+      "reserve": 15,
+      "analysisStatus": "nevyhodnoceno",
+      "priority": 51,
+      "priority_basis": "Srovnávací udržovaný byt; nižší priorita než původní byty k rekonstrukci. Kupní cena bez doložených dalších nákladů a prodejního ocenění neprokazuje výhodnost.",
+      "alternate_urls": [
+        "https://realitydirect.cz/katalog-realit/prodej-bytu-3-1-se-zasklenou-lodzii-mlada-boleslav"
+      ],
+      "notes": "Zakázka419, Jiří Dvořák/Reality Direct. Shodný vlastní detail a Sreality potvrzují dispozici, cenu5 990 000Kč, 2.NP ze12, užitných74m² a celkových80m². Rozdíl6m² odpovídá lodžii4m² a sklepu2m² zeSreality. Osobní vlastnictví výslovně v parametrechSreality, na vlastním webu nevyplněno. Byt prošel úpravami, zděné jádro, plastová okna, zasklená lodžie; kompletní rekonstrukce není doložena, klasifikace Udržovaný. Zveřejněna pouze ulice, č.p. nezjištěno. Inzerent výslovně uvádí fotografie upravenéAI; snímky vizuálně neověřeny. EReality náhledc758d347eed2140e uvádí celkových80m² a stejný text/makléře/cenu, není další samostatný byt. Od ostatních3+1 JanaPalacha se liší zakázkou419 a2.NP (ostatní3./4./7./11.NP); nejde o jejich změnu ceny. První skutečný záchyt20.12.2026, portál uvádí vložení16.12., které není datem našeho prvního pozorování.",
+      "area_m2": 74,
+      "advertised_area_m2": 74,
+      "price_czk": 5990000,
+      "exclude_reason": null,
+      "note": "Zakázka419, Jiří Dvořák/Reality Direct. Shodný vlastní detail a Sreality potvrzují dispozici, cenu5 990 000Kč, 2.NP ze12, užitných74m² a celkových80m². Rozdíl6m² odpovídá lodžii4m² a sklepu2m² zeSreality. Osobní vlastnictví výslovně v parametrechSreality, na vlastním webu nevyplněno. Byt prošel úpravami, zděné jádro, plastová okna, zasklená lodžie; kompletní rekonstrukce není doložena, klasifikace Udržovaný. Zveřejněna pouze ulice, č.p. nezjištěno. Inzerent výslovně uvádí fotografie upravenéAI; snímky vizuálně neověřeny. EReality náhledc758d347eed2140e uvádí celkových80m² a stejný text/makléře/cenu, není další samostatný byt. Od ostatních3+1 JanaPalacha se liší zakázkou419 a2.NP (ostatní3./4./7./11.NP); nejde o jejich změnu ceny. První skutečný záchyt20.12.2026, portál uvádí vložení16.12., které není datem našeho prvního pozorování.",
+      "observations": [
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": 5990000,
+          "area": 74,
+          "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Udržovaný",
+          "ownership": "Osobní",
+          "layout": "3+1"
         }
       ]
     }
   ],
   "github_written": true,
-  "published_at": "2026-12-18T23:46:49Z",
-  "last_successful_check": "2026-12-19",
+  "published_at": "2026-12-19T23:45:00Z",
+  "last_successful_check": "2026-12-20",
   "update_status": "partial",
-  "update_message": "Kontrola 19. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 potvrzených změn cen. Lidická1049644 v Mnichově Hradišti opakovaně výslovně již není v nabídce; přesunuta do archivu s posledním checked_at18.12., prodej nedoložen. Přidáno70 srovnávacích pozorování. Způsobilý vzorek28→27 vyřazením Lidické, nikoli pohybem cen.39 hlavních nabídek,15 dalších objektů odděleně,108 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz, C21 a eReality nepřístupné v nástroji bez známého HTTP kódu; Bidli aDumrealit jen katalog, konkrétníBidli230785 nepřístupný. Možné starší kopie, fotografie vizuálně neověřeny; úplnost trhu a ziskovost nepotvrzeny.",
+  "update_message": "Kontrola 20. 12. 2026: 1 nově ověřený unikátní byt 3+1 Jana Palacha, Mladá Boleslav II, zakázka419 / Sreality692736076, 74m² za5 990 000Kč. Vlastní RealityDirect a Sreality potvrzují totožnost; eReality80m² uvádí celkovou plochu včetně příslušenství, nikoli další byt. Stav Udržovaný, fotografie inzerent označuje jakoAI upravené. 0 potvrzených změn cen stejných sledovaných nemovitostí. Přidáno71 srovnávacích pozorování, vzorek27→28 novým bytem, nikoli pohybem trhu.40 hlavních nabídek,15 dalších objektů odděleně,109 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz aC21 nepřístupné v nástroji bez známéhoHTTPkódu; Bidli/Dumrealit jen katalog, konkrétníBidli230785 nepřístupný. eReality dnes dostupné. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny.",
   "archive": [
     {
       "id": "market-20261029-0",
@@ -69907,8 +71679,8 @@
       "price_per_m2_czk": 70615,
       "url": "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70",
       "source": "Vendula Snížková",
-      "checked_at": "2026-12-19",
-      "last_attempt_at": "2026-12-19",
+      "checked_at": "2026-12-20",
+      "last_attempt_at": "2026-12-20",
       "first_seen_at": "2026-11-30",
       "baseline": false,
       "verified": true,
@@ -70167,6 +71939,19 @@
           "ownership": "Osobní",
           "layout": "2+1",
           "note": "Vlastní detail nadále rezervováno, současná číselná cena nezveřejněna; historická price/purchase není dnešní cena."
+        },
+        {
+          "date": "2026-12-20",
+          "checked_at": "2026-12-20",
+          "price": null,
+          "area": 65,
+          "url": "https://www.vendulasnizkova.cz/prodej-bytu-2-1-mlada-boleslav-okres-mlada-boleslav-prodej-bytu-2-1-65-m2-mlada-boleslav-ul-havlickova-70",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "reserved",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+1",
+          "note": "Nadále rezervováno bez aktuální číselné ceny; historická price/purchase není dnešní cenové pozorování."
         }
       ]
     },
@@ -72020,11 +73805,11 @@
     }
   ],
   "pipeline": {
-    "last_scheduled_publication": "2026-12-18T23:46:49Z",
+    "last_scheduled_publication": "2026-12-19T23:45:00Z",
     "last_manual_publication": "2026-11-18T23:59:48Z",
     "scheduled_publication_status": "published",
-    "note": "Skutečný naplánovaný zápis19.12.2026:0 nových potvrzených unikátních nemovitostí,0 cenových změn,70 srovnávacích pozorování; Lidická1049644 výslovně ukončena, historie zachována. Stávající denní rozvrh beze změny.",
-    "last_attempt_at": "2026-12-18T23:46:49Z",
+    "note": "Skutečný naplánovaný zápis20.12.2026:1 nově ověřený unikátní byt,0 změn cen stejných sledovaných nemovitostí,71 srovnávacích pozorování. Celá historie zachována, denní rozvrh beze změny.",
+    "last_attempt_at": "2026-12-19T23:45:00Z",
     "last_attempt_status": "published",
     "automation_id": "6ae3ab64b5288191b5258dacd66b3804"
   },
@@ -73137,10 +74922,35 @@
       "new_unresolved_candidates": 0,
       "note": "Kontrola 19. 12. 2026: 0 nových potvrzených unikátních nemovitostí a 0 potvrzených změn cen. Lidická1049644 v Mnichově Hradišti opakovaně výslovně již není v nabídce; přesunuta do archivu s posledním checked_at18.12., prodej nedoložen. Přidáno70 srovnávacích pozorování. Způsobilý vzorek28→27 vyřazením Lidické, nikoli pohybem cen.39 hlavních nabídek,15 dalších objektů odděleně,108 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz, C21 a eReality nepřístupné v nástroji bez známého HTTP kódu; Bidli aDumrealit jen katalog, konkrétníBidli230785 nepřístupný. Možné starší kopie, fotografie vizuálně neověřeny; úplnost trhu a ziskovost nepotvrzeny.",
       "snapshot": "data/history/reality-2026-12-18T23-46-30Z.json"
+    },
+    {
+      "at": "2026-12-19T23:45:00Z",
+      "kind": "naplánovaná",
+      "status": "published",
+      "checked_at": "2026-12-20",
+      "new_investment_properties": 1,
+      "new_items": 1,
+      "new_additional_objects": 0,
+      "new_comparables": 1,
+      "new_unique_properties": 1,
+      "restored_items": 0,
+      "restored_comparables": 0,
+      "price_changes": 0,
+      "candidate_price_changes": 0,
+      "comparable_price_changes": 0,
+      "additional_object_price_changes": 0,
+      "unique_properties_with_price_changes": 0,
+      "new_reservations": 0,
+      "unconfirmed_items": 0,
+      "unconfirmed_comparables": 0,
+      "comparable_observations_added": 71,
+      "new_unresolved_candidates": 0,
+      "note": "Kontrola 20. 12. 2026: 1 nově ověřený unikátní byt 3+1 Jana Palacha, Mladá Boleslav II, zakázka419 / Sreality692736076, 74m² za5 990 000Kč. Vlastní RealityDirect a Sreality potvrzují totožnost; eReality80m² uvádí celkovou plochu včetně příslušenství, nikoli další byt. Stav Udržovaný, fotografie inzerent označuje jakoAI upravené. 0 potvrzených změn cen stejných sledovaných nemovitostí. Přidáno71 srovnávacích pozorování, vzorek27→28 novým bytem, nikoli pohybem trhu.40 hlavních nabídek,15 dalších objektů odděleně,109 comparables. Výběrově prověřeno12 požadovaných zdrojů a místníRK. iDNES, Reality.cz aC21 nepřístupné v nástroji bez známéhoHTTPkódu; Bidli/Dumrealit jen katalog, konkrétníBidli230785 nepřístupný. eReality dnes dostupné. Možné starší kopie; fotografie vizuálně neověřeny, úplnost trhu a ziskovost nepotvrzeny.",
+      "snapshot": "data/history/reality-2026-12-19T23-44-41Z.json"
     }
   ],
   "additional_objects_review": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-20",
     "items": [
       {
         "address": null,
@@ -73148,8 +74958,8 @@
         "land_area_m2": 728,
         "floors": 2,
         "floor": null,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-11",
         "baseline": false,
         "verified": true,
@@ -73628,6 +75438,18 @@
             "condition": "Před rekonstrukcí",
             "ownership": "Osobní",
             "layout": "Návrh 6 × 2+kk a 1 × 3+kk"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 6990000,
+            "area": 478,
+            "url": "https://www.sreality.cz/detail/prodej/komercni/ubytovani/brezina-brezina-/125358156",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Před rekonstrukcí",
+            "ownership": "Osobní",
+            "layout": "Návrh 6 × 2+kk a 1 × 3+kk"
           }
         ]
       },
@@ -73639,8 +75461,8 @@
         "land_area_m2": null,
         "floors": 2,
         "floor": null,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-12",
         "baseline": false,
         "verified": true,
@@ -74108,6 +75930,18 @@
             "condition": "Před rekonstrukcí",
             "ownership": null,
             "layout": "Projekt pěti bytů dle makléře"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 9990000,
+            "area": null,
+            "url": "https://www.remax-czech.cz/reality/detail/444616/prodej-jinych-prostor-skalsko",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Před rekonstrukcí",
+            "ownership": null,
+            "layout": "Projekt pěti bytů dle makléře"
           }
         ]
       },
@@ -74126,8 +75960,8 @@
         "linkType": "detail-overen",
         "first_seen_at": "2026-11-09",
         "baseline": false,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "status": "active",
         "renovation": null,
         "resale": null,
@@ -74605,6 +76439,18 @@
             "condition": "Dobrý stav dle inzerátu",
             "ownership": null,
             "layout": "7 bytů dle inzerátu"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 22500000,
+            "area": 360,
+            "url": "https://www.videobydleni.cz/detail/4415875/prodej-cinzovniho-domu-mlada-boleslav-mlada-boleslav-iv-tovacovskeho-360m2",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Dobrý stav dle inzerátu",
+            "ownership": null,
+            "layout": "7 bytů dle inzerátu"
           }
         ],
         "alternate_urls": [
@@ -74644,7 +76490,7 @@
         "purchase": 14990000,
         "price_per_m2_czk": 49967,
         "source": "Sreality / M&M Reality",
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-20",
         "verified": true,
         "detail_verified": true,
         "photos_verified": false,
@@ -75079,10 +76925,22 @@
             "condition": "Převážně před rekonstrukcí",
             "ownership": "Osobní",
             "layout": null
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 14990000,
+            "area": 300,
+            "url": "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/mlada-boleslav-mlada-boleslav-i-prazska-brana/1782514508",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Převážně před rekonstrukcí",
+            "ownership": "Osobní",
+            "layout": null
           }
         ],
         "priority_basis": "Pořadí technické a právní prověrky; bez podloženého rozpočtu a prodejní ceny není potvrzená ziskovost.",
-        "last_attempt_at": "2026-12-19",
+        "last_attempt_at": "2026-12-20",
         "archived_at": "2026-11-07",
         "archive_category": "additional_object",
         "archive_reason": "7.11.2026 detail při opakovaném otevření HTTP 404. Poslední úspěšné checked_at 6.11. zachováno; zmizení není důkaz prodeje.",
@@ -75105,8 +76963,8 @@
         "ownership": null,
         "land_area_m2": 548,
         "floor": null,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-15",
         "baseline": false,
         "status": "active",
@@ -75555,6 +77413,18 @@
             "condition": "Velmi dobrý dle parametrů, rozdílný stav bytů",
             "ownership": null,
             "layout": "2× 1+kk, 3+kk, 4+1, 2+1 a obchod"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 23990000,
+            "area": 861,
+            "url": "https://www.nextreality.cz/detail/116136/prodej-komercniho-objektu-cinzovni-dum-861-m",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Velmi dobrý dle parametrů, rozdílný stav bytů",
+            "ownership": null,
+            "layout": "2× 1+kk, 3+kk, 4+1, 2+1 a obchod"
           }
         ]
       },
@@ -75564,8 +77434,8 @@
         "floor": null,
         "first_seen_at": "2026-11-24",
         "baseline": false,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "verified": true,
         "detail_verified": true,
         "photos_verified": false,
@@ -75921,6 +77791,18 @@
             "condition": "V rekonstrukci",
             "ownership": null,
             "layout": "Projekt 8 × 1+kk, 2 × 1+1, 3 × 2+kk"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": null,
+            "area": 664,
+            "url": "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/benatky-nad-jizerou-benatky-nad-jizerou-i-husovo-namesti/2836426828",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "V rekonstrukci",
+            "ownership": null,
+            "layout": "Projekt 8 × 1+kk, 2 × 1+1, 3 × 2+kk"
           }
         ],
         "last_known_price_czk": 33000000
@@ -75932,8 +77814,8 @@
         "floor": null,
         "ownership": null,
         "photos_verified": false,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-10",
         "baseline": false,
         "verified": true,
@@ -76407,6 +78289,18 @@
             "condition": "Dobrý dle parametrů, rekonstrukce zvažována",
             "ownership": null,
             "layout": null
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 8500000,
+            "area": 370,
+            "url": "https://www.remax-czech.cz/reality/detail/425520/prodej-jinych-prostor-lustenice",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Dobrý dle parametrů, rekonstrukce zvažována",
+            "ownership": null,
+            "layout": null
           }
         ]
       },
@@ -76419,8 +78313,8 @@
         "floors": 3,
         "floor": null,
         "ownership": null,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-13",
         "baseline": false,
         "verified": true,
@@ -76884,6 +78778,18 @@
             "condition": "Před rekonstrukcí",
             "ownership": null,
             "layout": null
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 6990000,
+            "area": 550,
+            "url": "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/zercice-zercice-/3751284812",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Před rekonstrukcí",
+            "ownership": null,
+            "layout": null
           }
         ]
       },
@@ -76893,8 +78799,8 @@
         "land_area_m2": 3869,
         "floors": null,
         "floor": null,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-11",
         "baseline": false,
         "verified": true,
@@ -77369,14 +79275,26 @@
             "condition": "Před rekonstrukcí",
             "ownership": null,
             "layout": "3 místnosti v původním domě, další stavby"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 8400000,
+            "area": 120,
+            "url": "https://buresreality.cz/zemedelska-usedlost-s-investicnim-potencialem-horni-cetno",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Před rekonstrukcí",
+            "ownership": null,
+            "layout": "3 místnosti v původním domě, další stavby"
           }
         ]
       },
       {
         "first_seen_at": "2026-11-18",
         "baseline": false,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "verified": true,
         "status": "active",
         "address": null,
@@ -77798,12 +79716,24 @@
             "condition": "Po rekonstrukci dle inzerátu",
             "ownership": null,
             "layout": "3+1, 2× 2+1, 2× 2+kk a 3 nebytové prostory"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": null,
+            "area": 380,
+            "url": "https://www.mmreality.cz/nemovitosti/904019/",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Po rekonstrukci dle inzerátu",
+            "ownership": null,
+            "layout": "3+1, 2× 2+1, 2× 2+kk a 3 nebytové prostory"
           }
         ]
       },
       {
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-13",
         "baseline": false,
         "status": "active",
@@ -78240,14 +80170,26 @@
             "condition": "Po částečné rekonstrukci dle nabídky",
             "ownership": "Osobní",
             "layout": "30 lůžek plus přistýlky, restaurace"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 16499000,
+            "area": 620,
+            "url": "https://dodo-reality.cz/prodej-penzion-mukarov",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Po částečné rekonstrukci dle nabídky",
+            "ownership": "Osobní",
+            "layout": "30 lůžek plus přistýlky, restaurace"
           }
         ]
       },
       {
         "first_seen_at": "2026-11-17",
         "baseline": false,
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "verified": true,
         "status": "active",
         "address": "Jaselská 134/18, Mladá Boleslav II",
@@ -78674,6 +80616,18 @@
             "condition": "Rekonstrukce 2003 a půdní vestavba 2015 dle inzerátu",
             "ownership": null,
             "layout": "Kanceláře, skladová hala a 1 byt podle popisu"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 38000000,
+            "area": 873,
+            "url": "https://realitnitrh.e15.cz/prodej-komercni-nemovitosti-mlada-boleslav-okres-mlada-boleslav-kancelarska-budova-se-skladovou-halou-a-parkovanim-v-centru-mlade-boleslavi-214468",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Rekonstrukce 2003 a půdní vestavba 2015 dle inzerátu",
+            "ownership": null,
+            "layout": "Kanceláře, skladová hala a 1 byt podle popisu"
           }
         ],
         "alternate_urls": [
@@ -78681,8 +80635,8 @@
         ]
       },
       {
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "verified": true,
         "detail_verified": true,
         "photos_verified": false,
@@ -79189,6 +81143,18 @@
             "condition": "Po rekonstrukci 2022–2023, fasáda a střecha nedokončené",
             "ownership": null,
             "layout": "3+kk60,2;1+kk37,8;1+kk37,5;1+kk32,8;3+kk56,4;1+kk31,1;2+kk33,5 dle prodejce"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": null,
+            "area": 287,
+            "url": "https://www.conre.cz/prodej-cinzovniho-domu-mnichovo-hradiste-okres-mlada-boleslav-prodej-bytoveho-domu-289-m2-mnichovo-hradiste-98",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Po rekonstrukci 2022–2023, fasáda a střecha nedokončené",
+            "ownership": null,
+            "layout": "3+kk60,2;1+kk37,8;1+kk37,5;1+kk32,8;3+kk56,4;1+kk31,1;2+kk33,5 dle prodejce"
           }
         ]
       },
@@ -79216,8 +81182,8 @@
         "alternate_urls": [
           "https://www.sreality.cz/detail/prodej/komercni/ubytovani/mlada-boleslav-mlada-boleslav-ii-ceskobratrske-namesti/3491827788"
         ],
-        "checked_at": "2026-12-19",
-        "last_attempt_at": "2026-12-19",
+        "checked_at": "2026-12-20",
+        "last_attempt_at": "2026-12-20",
         "first_seen_at": "2026-11-21",
         "baseline": false,
         "verified": true,
@@ -79590,6 +81556,18 @@
             "condition": "Velmi dobrý dle inzerenta",
             "ownership": "Osobní",
             "layout": null
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": null,
+            "area": 961,
+            "url": "https://www.mmreality.cz/nemovitosti/956976/",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Velmi dobrý dle inzerenta",
+            "ownership": "Osobní",
+            "layout": null
           }
         ]
       },
@@ -79617,7 +81595,7 @@
           "units": 4,
           "permit_verified": false
         },
-        "checked_at": "2026-12-19",
+        "checked_at": "2026-12-20",
         "verified": true,
         "detail_verified": true,
         "photos_verified": false,
@@ -80131,6 +82109,18 @@
             "condition": "Udržovaný, 2 byty rekonstruované",
             "ownership": null,
             "layout": "2+1, 2+1, 3+1, 4+1"
+          },
+          {
+            "date": "2026-12-20",
+            "checked_at": "2026-12-20",
+            "price": 9900000,
+            "area": 348,
+            "url": "https://www.sreality.cz/detail/prodej/komercni/cinzovni-dum/kropacova-vrutice-kropacova-vrutice-/354067276",
+            "verification": "retrieved_detail_may_be_cached",
+            "status": "active",
+            "condition": "Udržovaný, 2 byty rekonstruované",
+            "ownership": null,
+            "layout": "2+1, 2+1, 3+1, 4+1"
           }
         ],
         "distance_to_mb": {
@@ -80140,11 +82130,11 @@
         },
         "source_roi_claim_percent": 3.5,
         "verified_roi_percent": null,
-        "last_attempt_at": "2026-12-19",
+        "last_attempt_at": "2026-12-20",
         "status": "active"
       }
     ],
-    "notes": "7.12.2026 otevřeno 15 dosavadních dalších objektů odděleně, bez nového potvrzeného objektu a změny ceny; dokumentace a povolení nezávisle neověřeny. Kontrola10.12.2026:15 oddělených objektů, ceny sledovaných objektů beze změny; HorníCetno ověřeno na zavedeném webu makléře z přibližně třítýdenní kopie. Není zaručeno úplné pokrytí do30km. Kontrola18.12.2026:15 konkrétních detailů otevřeno; žádná potvrzená změna ceny ani nový další objekt. Vymezení převodu, projektované výměry, povolení a reálné výnosy nezávisle neověřeny; úplné pokrytí do30km není zaručeno. Kontrola19.12.2026:15 zavedených konkrétních detailů otevřeno; žádná potvrzená změna ceny ani nový další objekt. Podklady pro přestavbu a výnosy nezávisle neověřeny; úplné pokrytí do30km nepotvrzeno.",
+    "notes": "7.12.2026 otevřeno 15 dosavadních dalších objektů odděleně, bez nového potvrzeného objektu a změny ceny; dokumentace a povolení nezávisle neověřeny. Kontrola10.12.2026:15 oddělených objektů, ceny sledovaných objektů beze změny; HorníCetno ověřeno na zavedeném webu makléře z přibližně třítýdenní kopie. Není zaručeno úplné pokrytí do30km. Kontrola18.12.2026:15 konkrétních detailů otevřeno; žádná potvrzená změna ceny ani nový další objekt. Vymezení převodu, projektované výměry, povolení a reálné výnosy nezávisle neověřeny; úplné pokrytí do30km není zaručeno. Kontrola19.12.2026:15 zavedených konkrétních detailů otevřeno; žádná potvrzená změna ceny ani nový další objekt. Podklady pro přestavbu a výnosy nezávisle neověřeny; úplné pokrytí do30km nepotvrzeno. Kontrola20.12.2026:15 zavedených konkrétních detailů otevřeno; bez nového objektu a potvrzené změny ceny. Povolení, právní vymezení a výnosy nezávisle neověřeny; úplné pokrytí do30km nepotvrzeno.",
     "url": "https://www.sreality.cz/detail/prodej/komercni/ubytovani/mlada-boleslav-mlada-boleslav-/3665883212",
     "unconfirmed_ids": [
       "next-N118604"
@@ -80438,14 +82428,14 @@
     ]
   },
   "comparable_sample_summary": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-20",
     "price_type": "nabídkové",
-    "total_records": 108,
-    "eligible_records": 27,
+    "total_records": 109,
+    "eligible_records": 28,
     "previous_total_records": 108,
-    "previous_eligible_records": 28,
+    "previous_eligible_records": 27,
     "method": "Poslední ověřené pozorování každého unikátního bytu do 30 dnů. Skupiny podle města, části, dispozice, stavu, vlastnictví a velikosti. Rezervace, podmíněné ceny a nejasné výměry mimo statistiky. Ani medián pěti nabídek není automatický odhad prodeje.",
-    "composition_note": "Způsobilý vzorek28→27: Lidická1049644 výslovně již není v nabídce, vyřazena. Žádná potvrzená změna ceny stejných sledovaných bytů; posun souhrnů je změna složení vzorku, nikoli vývoj trhu. Rezervace a nejasné výměry zůstávají mimo statistiky.",
+    "composition_note": "Způsobilý vzorek27→28 přidáním nově ověřeného3+1 JanaPalacha419 (74m²,Udržovaný,Osobní). Žádná potvrzená změna ceny stejné sledované nemovitosti; případná změna mediánu je změna složení vzorku, nikoli vývoj trhu. Rezervace a nejasné výměry zůstávají mimo statistiky.",
     "groups": [
       {
         "group": "Mladá Boleslav | Mladá Boleslav II | 2+kk | Před rekonstrukcí | Osobní | do 45 m²",
@@ -80458,7 +82448,7 @@
         "samples": [
           {
             "property_id": "sreality-809287756",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/809287756",
             "area_m2": 40,
             "price_czk": 4590000
@@ -80476,14 +82466,14 @@
         "samples": [
           {
             "property_id": "sreality-226889804",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/226889804",
             "area_m2": 84,
             "price_czk": 6690000
           },
           {
             "property_id": "sreality-3950841932",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-palackeho/3950841932",
             "area_m2": 74.12,
             "price_czk": 6290000
@@ -80492,7 +82482,7 @@
       },
       {
         "group": "Mladá Boleslav | Mladá Boleslav II | 3+1 | Udržovaný | Osobní | 65–84 m²",
-        "n": 5,
+        "n": 6,
         "min_area_m2": 73,
         "max_area_m2": 82.9,
         "reference_price_czk": null,
@@ -80501,42 +82491,49 @@
         "samples": [
           {
             "property_id": "sreality-2475896908",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2475896908",
             "area_m2": 80,
             "price_czk": 6300000
           },
           {
             "property_id": "sreality-2973331532",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3+1/mlada-boleslav-mlada-boleslav-ii-/2973331532",
             "area_m2": 73,
             "price_czk": 5750000
           },
           {
             "property_id": "sreality-1932558412",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-laurinova/1932558412",
             "area_m2": 82.9,
             "price_czk": 5290000
           },
           {
             "property_id": "sreality-2213027916",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/2213027916",
             "area_m2": 81.66,
             "price_czk": 5900000
           },
           {
             "property_id": "sreality-3469221964",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-17-listopadu/3469221964",
             "area_m2": 77,
             "price_czk": 5680000
+          },
+          {
+            "property_id": "sreality-692736076",
+            "checked_at": "2026-12-20",
+            "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-ii-jana-palacha/692736076",
+            "area_m2": 74,
+            "price_czk": 5990000
           }
         ],
-        "descriptive_offer_median_czk": 5750000,
-        "descriptive_offer_median_per_m2_czk": 73766
+        "descriptive_offer_median_czk": 5825000,
+        "descriptive_offer_median_per_m2_czk": 76258
       },
       {
         "group": "Bakov nad Jizerou | Bakov nad Jizerou | 3+1 | Po rekonstrukci | Osobní | 45–64 m²",
@@ -80549,7 +82546,7 @@
         "samples": [
           {
             "property_id": "sreality-2566651980",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/bakov-nad-jizerou-bakov-nad-jizerou-druzstevni/2566651980",
             "area_m2": 59,
             "price_czk": 5850000
@@ -80567,7 +82564,7 @@
         "samples": [
           {
             "property_id": "sreality-134918220",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/bakov-nad-jizerou-bakov-nad-jizerou-zizkova/134918220",
             "area_m2": 58,
             "price_czk": 6290000
@@ -80585,7 +82582,7 @@
         "samples": [
           {
             "property_id": "sreality-2565690956",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mnichovo-hradiste-mnichovo-hradiste-v-cestkach/2565690956",
             "area_m2": 54,
             "price_czk": 5300000
@@ -80603,7 +82600,7 @@
         "samples": [
           {
             "property_id": "sreality-2028593228",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-vaneckova/2028593228",
             "area_m2": 62,
             "price_czk": 3495000
@@ -80621,7 +82618,7 @@
         "samples": [
           {
             "property_id": "sreality-1970679884",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/benatky-nad-jizerou-benatky-nad-jizerou-i-krouskeho/1970679884",
             "area_m2": 73.2,
             "price_czk": 5790000
@@ -80639,7 +82636,7 @@
         "samples": [
           {
             "property_id": "idnes-6ad6065b",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-havlickova/4081324108",
             "area_m2": 69.14,
             "price_czk": 4690000
@@ -80657,7 +82654,7 @@
         "samples": [
           {
             "property_id": "realitydirect-381",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://realitydirect.cz/katalog-realit/prodej-bytu-3-kk-po-celkove-rekonstrukci-dukelska-ulice-mlada-boleslav",
             "area_m2": 60,
             "price_czk": 5890000
@@ -80675,21 +82672,21 @@
         "samples": [
           {
             "property_id": "videobydleni-4419277",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.videobydleni.cz/detail/4419277/prodej-bytu-2-1-mlada-boleslav-mlada-boleslav-ii-palackeho-53m2",
             "area_m2": 53,
             "price_czk": 5790000
           },
           {
             "property_id": "sreality-4180148300",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-nerudova/4180148300",
             "area_m2": 51,
             "price_czk": 5300000
           },
           {
             "property_id": "sreality-2982899788",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/2982899788",
             "area_m2": 64,
             "price_czk": 5595000
@@ -80707,7 +82704,7 @@
         "samples": [
           {
             "property_id": "sreality-4008968268",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-s-k-neumanna/4008968268",
             "area_m2": 62,
             "price_czk": 5190000
@@ -80725,7 +82722,7 @@
         "samples": [
           {
             "property_id": "sreality-680140876",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-i-zelezna/680140876",
             "area_m2": 65.1,
             "price_czk": 5490000
@@ -80743,7 +82740,7 @@
         "samples": [
           {
             "property_id": "ceskereality-3909322",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.ceskereality.cz/prodej/byty/byty-2-kk/benatky-nad-jizerou/prodej-bytu-2-kk-59-m2-prazska-3909322.html",
             "area_m2": 59,
             "price_czk": 5250000
@@ -80761,7 +82758,7 @@
         "samples": [
           {
             "property_id": "sreality-4267184204",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-i-starofarni/4267184204",
             "area_m2": 67,
             "price_czk": 5990000
@@ -80779,14 +82776,14 @@
         "samples": [
           {
             "property_id": "sreality-1332346956",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.nemovitosti.edoreality.cz/reality/prodej-bytu-1-1-v-ov-v-mlade-boleslavi-17-listopadu-4296/",
             "area_m2": 40.67,
             "price_czk": 4200000
           },
           {
             "property_id": "sreality-1749483596",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/mlada-boleslav-mlada-boleslav-ii-na-radouci/1749483596",
             "area_m2": 44,
             "price_czk": 4570000
@@ -80804,7 +82801,7 @@
         "samples": [
           {
             "property_id": "sreality-160395340",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-ii-u-stadionu/160395340",
             "area_m2": 65.13,
             "price_czk": 5540000
@@ -80822,7 +82819,7 @@
         "samples": [
           {
             "property_id": "next-N120897",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/mlada-boleslav-mlada-boleslav-iii-vychodni/3195822156",
             "area_m2": 66.7,
             "price_czk": 6450000
@@ -80840,7 +82837,7 @@
         "samples": [
           {
             "property_id": "sreality-1718808652",
-            "checked_at": "2026-12-19",
+            "checked_at": "2026-12-20",
             "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1718808652",
             "area_m2": 60,
             "price_czk": 5790000
