@@ -4,7 +4,7 @@
   "collected_at": "2026-12-31",
   "scope": "Mladá Boleslav a okolí do 30 km; hlavní výběr čtyři požadovaná města",
   "coverage": "partial_public_web_search_not_exhaustive",
-  "verification_note": "Kontrola 31.12.2026: 1 nová ověřená investiční nabídka k prověření (původní2+kk Havlíčkova/1447907404 za3,79mil.Kč), mimo cenové statistiky a doporučení pro rozpory čisté plochy41,3/40,29m² a příslušenství.2 potvrzená zlevnění: Vaněčkova3+kk/N119603 4,395→4,15mil.Kč (-245tis.,-5,57%); náměstí Míru2+1/420260661 6,29→6,19mil.Kč (-100tis.,-1,59%). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská995407 nyní nepotvrzená a archivována s posledním checked_at30.12.: přímý Sreality opakovaně nedostupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen.37 hlavních nabídek,15 dalších objektů odděleně,115comparables a70 nových srovnávacích pozorování. Způsobilý vzorek23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny stále pod5 byty, automatický odhad a ziskovost nezjištěny. PerfectLiving JanaPalacha61,2m²/4,95mil.Kč výslovně Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena.35 zdrojových kontrol včetně12 požadovaných a místních RK; iDNES Gorkého dnes dostupný9,5mil.Kč, Reality.cz/CENTURY21 nepřístupné bez známéhoHTTPkódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nikoli úplné pokrytí trhu.",
+  "verification_note": "Kontrola 31. 12. 2026: 1 nový ověřený kandidát 2+kk před rekonstrukcí, Havlíčkova/1447907404 za 3,79 mil. Kč. Kvůli rozporným výměrám (text 41,3 m², součet místností 40,29 m², odlišné příslušenství) zachován pouze ve vyloučených záznamech a comparables s čistou plochou null; mimo hlavní seznam, statistiky a doporučení. Dvě potvrzená zlevnění: Vaněčkova 3+kk/N119603 z 4,395 na 4,15 mil. Kč (−245 tis., −5,57 %); náměstí Míru 2+1/420260661 z 6,29 na 6,19 mil. Kč (−100 tis., −1,59 %). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská 995407 nepotvrzená a archivována s posledním checked_at 30. 12.: Sreality opakovaně nepřístupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen. Celkem 36 hlavních nabídek, 15 dalších objektů odděleně, 115 comparables a 70 nových srovnávacích pozorování. Způsobilý vzorek 23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny mají méně než 5 bytů, nedostatek dat pro automatické ocenění či doložení ziskovosti. Perfect Living, Jana Palacha 61,2 m² za nabídkových 4,95 mil. Kč: vlastní web uvádí Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena. Celkem 35 zdrojových kontrol včetně 12 požadovaných a místních RK; iDNES Gorkého dnes dostupný za 9,5 mil. Kč, Reality.cz/CENTURY 21 nepřístupné bez známého HTTP kódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nejde o úplné pokrytí trhu. Oprava dat v rámci stejného běhu po odmítnutí neurčené plochy webem; kód webu nezměněn.",
   "items": [
     {
       "id": "sreality-2028593228",
@@ -1150,68 +1150,6 @@
           "condition": "Před rekonstrukcí",
           "ownership": "Osobní",
           "layout": "1+kk"
-        }
-      ]
-    },
-    {
-      "id": "sreality-1447907404",
-      "property_id": "sreality-1447907404",
-      "name": "Byt 2+kk před rekonstrukcí, Havlíčkova",
-      "city": "Mladá Boleslav",
-      "district": "Mladá Boleslav II",
-      "street": "Havlíčkova",
-      "address": null,
-      "location": "Mladá Boleslav – Mladá Boleslav II",
-      "type": "Byt 2+kk",
-      "layout": "2+kk",
-      "condition": "Před rekonstrukcí",
-      "ownership": "Osobní",
-      "area": null,
-      "area_m2": null,
-      "advertised_area_m2": 41.3,
-      "land_area_m2": null,
-      "floor": null,
-      "floors": null,
-      "price": 3790000,
-      "purchase": 3790000,
-      "price_czk": 3790000,
-      "price_per_m2_czk": null,
-      "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1447907404",
-      "source": "Sreality",
-      "first_seen_at": "2026-12-31",
-      "baseline": false,
-      "checked_at": "2026-12-31",
-      "last_attempt_at": "2026-12-31",
-      "verified": true,
-      "detail_verified": true,
-      "photos_verified": false,
-      "recommended": false,
-      "status": "active",
-      "linkType": "detail-overen",
-      "verification_status": "detail_verified",
-      "exclude_reason": "Rozporné plochy: čistá41,3m² versus součet místností40,29m², příslušenství v textu a parametrech odlišné. Doložit rozpis; mimo statistiky.",
-      "notes": "Původní vyklizený byt ke kompletní rekonstrukci, osobní vlastnictví explicitně. Text uvádí přibližně41,3m² čisté a50,42m² celkem, příslušenství5,36+0,76+3m². Součet uvedených vnitřních místností ale40,29m². Parametry lodžie6 a sklep4m² nesouhlasí s textem. Čistou plochu do doložení ponechávám null, inzerovaných41,3m² jen informativně. Text6.patro versus parametr6.podlaží, skutečné NP null. Galerie obsahuje vizualizace. Náklady rekonstrukce, rezerva a prodejní cena nedoloženy. Odlišné podlaží, plocha a členění proti dosavadním Havlíčkova40m²/3.NP a60m²/4.NP; neduplikováno.",
-      "note": "Původní vyklizený byt ke kompletní rekonstrukci, osobní vlastnictví explicitně. Text uvádí přibližně41,3m² čisté a50,42m² celkem, příslušenství5,36+0,76+3m². Součet uvedených vnitřních místností ale40,29m². Parametry lodžie6 a sklep4m² nesouhlasí s textem. Čistou plochu do doložení ponechávám null, inzerovaných41,3m² jen informativně. Text6.patro versus parametr6.podlaží, skutečné NP null. Galerie obsahuje vizualizace. Náklady rekonstrukce, rezerva a prodejní cena nedoloženy. Odlišné podlaží, plocha a členění proti dosavadním Havlíčkova40m²/3.NP a60m²/4.NP; neduplikováno.",
-      "renovation": null,
-      "resale": null,
-      "other": null,
-      "reserve": 15,
-      "analysisStatus": "nevyhodnoceno",
-      "priority": 3,
-      "priority_basis": "Původní byt s ověřenou nabídkovou cenou; priorita k ověření ploch a rozpočtu, nikoli potvrzená ziskovost.",
-      "main_photo_url": null,
-      "priceHistory": [
-        {
-          "date": "2026-12-31",
-          "checked_at": "2026-12-31",
-          "price": 3790000,
-          "area": null,
-          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1447907404",
-          "verification": "retrieved_detail_may_be_cached",
-          "status": "active",
-          "condition": "Před rekonstrukcí",
-          "ownership": "Osobní",
-          "layout": "2+kk"
         }
       ]
     },
@@ -32968,7 +32906,7 @@
         "https://www.sreality.cz/detail/prodej/byt/2%2B1/mlada-boleslav-mlada-boleslav-iii-dukelska/1329270860",
         "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1447907404"
       ],
-      "notes": "Vybrané konkrétní detaily čitelné. Dvě potvrzené změny stejné nabídky: VaněčkovaN119603 4,395→4,15mil.Kč; náměstí Míru420260661 6,29→6,19mil.Kč. Nový původní2+kk Havlíčkova1447907404 za3,79mil.Kč s rozpory ploch, mimo statistiky. Dukelská995407 opakovaně nepřístupná, náhradní portály mimo nabídku, archivována s posledním checked_at30.12. Ostatní staré nepřístupné nabídky neobnoveny z indexových kopií. Pouze výběrová kontrola, nikoli celý katalog. Možné mezipaměti; fotografie a stavební/právní dokumentace nezávisle neověřeny."
+      "notes": "Vybrané konkrétní detaily čitelné. Dvě potvrzené změny stejné nabídky: VaněčkovaN119603 4,395→4,15mil.Kč; náměstí Míru420260661 6,29→6,19mil.Kč. Nový původní2+kk Havlíčkova1447907404 za3,79mil.Kč s rozpory ploch, pouze excluded a comparables, mimo hlavní seznam, statistiky a doporučení. Dukelská995407 opakovaně nepřístupná, náhradní portály mimo nabídku, archivována s posledním checked_at30.12. Ostatní staré nepřístupné nabídky neobnoveny z indexových kopií. Pouze výběrová kontrola, nikoli celý katalog. Možné mezipaměti; fotografie a stavební/právní dokumentace nezávisle neověřeny."
     },
     {
       "source": "Bezrealitky",
@@ -34013,6 +33951,69 @@
         "sreality-2510254156"
       ],
       "reason": "7.NP a parametr71m²/lodžie cca7m² podobné dosavadnímu2510254156. Ověřená identita chybí, proto nevytvářím duplicitní comparable ani časové zlevnění. Nový detail celkem80m², lodžie6,8vtextu/7vparametru a sklep3m² bez jasného rozpisu; čistá plocha null. Byt má koupelnu2019/kuchyň2021, plná rekonstrukce nedoložena. Oprava domu2023 není oprava bytu."
+    },
+    {
+      "id": "sreality-1447907404",
+      "property_id": "sreality-1447907404",
+      "name": "Byt 2+kk před rekonstrukcí, Havlíčkova",
+      "city": "Mladá Boleslav",
+      "district": "Mladá Boleslav II",
+      "street": "Havlíčkova",
+      "address": null,
+      "location": "Mladá Boleslav – Mladá Boleslav II",
+      "type": "Byt 2+kk",
+      "layout": "2+kk",
+      "condition": "Před rekonstrukcí",
+      "ownership": "Osobní",
+      "area": null,
+      "area_m2": null,
+      "advertised_area_m2": 41.3,
+      "land_area_m2": null,
+      "floor": null,
+      "floors": null,
+      "price": 3790000,
+      "purchase": 3790000,
+      "price_czk": 3790000,
+      "price_per_m2_czk": null,
+      "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1447907404",
+      "source": "Sreality",
+      "first_seen_at": "2026-12-31",
+      "baseline": false,
+      "checked_at": "2026-12-31",
+      "last_attempt_at": "2026-12-31",
+      "verified": true,
+      "detail_verified": true,
+      "photos_verified": false,
+      "recommended": false,
+      "status": "excluded_area_conflict",
+      "linkType": "detail-overen",
+      "verification_status": "detail_verified",
+      "exclude_reason": "Rozporné plochy: čistá41,3m² versus součet místností40,29m², příslušenství v textu a parametrech odlišné. Doložit rozpis; mimo statistiky.",
+      "notes": "Původní vyklizený byt ke kompletní rekonstrukci, osobní vlastnictví explicitně. Text uvádí přibližně41,3m² čisté a50,42m² celkem, příslušenství5,36+0,76+3m². Součet uvedených vnitřních místností ale40,29m². Parametry lodžie6 a sklep4m² nesouhlasí s textem. Čistou plochu do doložení ponechávám null, inzerovaných41,3m² jen informativně. Text6.patro versus parametr6.podlaží, skutečné NP null. Galerie obsahuje vizualizace. Náklady rekonstrukce, rezerva a prodejní cena nedoloženy. Odlišné podlaží, plocha a členění proti dosavadním Havlíčkova40m²/3.NP a60m²/4.NP; neduplikováno.",
+      "note": "Původní vyklizený byt ke kompletní rekonstrukci, osobní vlastnictví explicitně. Text uvádí přibližně41,3m² čisté a50,42m² celkem, příslušenství5,36+0,76+3m². Součet uvedených vnitřních místností ale40,29m². Parametry lodžie6 a sklep4m² nesouhlasí s textem. Čistou plochu do doložení ponechávám null, inzerovaných41,3m² jen informativně. Text6.patro versus parametr6.podlaží, skutečné NP null. Galerie obsahuje vizualizace. Náklady rekonstrukce, rezerva a prodejní cena nedoloženy. Odlišné podlaží, plocha a členění proti dosavadním Havlíčkova40m²/3.NP a60m²/4.NP; neduplikováno.",
+      "renovation": null,
+      "resale": null,
+      "other": null,
+      "reserve": null,
+      "analysisStatus": "nevyhodnoceno",
+      "priority": 3,
+      "priority_basis": "Původní byt s ověřenou nabídkovou cenou; priorita k ověření ploch a rozpočtu, nikoli potvrzená ziskovost.",
+      "main_photo_url": null,
+      "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "checked_at": "2026-12-31",
+          "price": 3790000,
+          "area": null,
+          "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/mlada-boleslav-mlada-boleslav-ii-havlickova/1447907404",
+          "verification": "retrieved_detail_may_be_cached",
+          "status": "active",
+          "condition": "Před rekonstrukcí",
+          "ownership": "Osobní",
+          "layout": "2+kk"
+        }
+      ],
+      "reason": "Rozporné plochy: čistá41,3m² versus součet místností40,29m², příslušenství v textu a parametrech odlišné. Doložit rozpis; mimo statistiky. Mimo hlavní seznam: aplikace vyžaduje jednoznačnou kladnou plochu; nepřevádím inzerovaný údaj na ověřenou čistou výměru."
     }
   ],
   "historical_comparison": {
@@ -34428,11 +34429,13 @@
     "latest_run": {
       "checked_at": "2026-12-31",
       "price_changes": 2,
-      "new_items": 1,
+      "new_items": 0,
       "new_comparables": 1,
       "unconfirmed_items": 1,
       "unconfirmed_comparables": 1,
-      "note": "Kontrola 31.12.2026: 1 nová ověřená investiční nabídka k prověření (původní2+kk Havlíčkova/1447907404 za3,79mil.Kč), mimo cenové statistiky a doporučení pro rozpory čisté plochy41,3/40,29m² a příslušenství.2 potvrzená zlevnění: Vaněčkova3+kk/N119603 4,395→4,15mil.Kč (-245tis.,-5,57%); náměstí Míru2+1/420260661 6,29→6,19mil.Kč (-100tis.,-1,59%). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská995407 nyní nepotvrzená a archivována s posledním checked_at30.12.: přímý Sreality opakovaně nedostupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen.37 hlavních nabídek,15 dalších objektů odděleně,115comparables a70 nových srovnávacích pozorování. Způsobilý vzorek23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny stále pod5 byty, automatický odhad a ziskovost nezjištěny. PerfectLiving JanaPalacha61,2m²/4,95mil.Kč výslovně Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena.35 zdrojových kontrol včetně12 požadovaných a místních RK; iDNES Gorkého dnes dostupný9,5mil.Kč, Reality.cz/CENTURY21 nepřístupné bez známéhoHTTPkódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nikoli úplné pokrytí trhu."
+      "note": "Kontrola 31. 12. 2026: 1 nový ověřený kandidát 2+kk před rekonstrukcí, Havlíčkova/1447907404 za 3,79 mil. Kč. Kvůli rozporným výměrám (text 41,3 m², součet místností 40,29 m², odlišné příslušenství) zachován pouze ve vyloučených záznamech a comparables s čistou plochou null; mimo hlavní seznam, statistiky a doporučení. Dvě potvrzená zlevnění: Vaněčkova 3+kk/N119603 z 4,395 na 4,15 mil. Kč (−245 tis., −5,57 %); náměstí Míru 2+1/420260661 z 6,29 na 6,19 mil. Kč (−100 tis., −1,59 %). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská 995407 nepotvrzená a archivována s posledním checked_at 30. 12.: Sreality opakovaně nepřístupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen. Celkem 36 hlavních nabídek, 15 dalších objektů odděleně, 115 comparables a 70 nových srovnávacích pozorování. Způsobilý vzorek 23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny mají méně než 5 bytů, nedostatek dat pro automatické ocenění či doložení ziskovosti. Perfect Living, Jana Palacha 61,2 m² za nabídkových 4,95 mil. Kč: vlastní web uvádí Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena. Celkem 35 zdrojových kontrol včetně 12 požadovaných a místních RK; iDNES Gorkého dnes dostupný za 9,5 mil. Kč, Reality.cz/CENTURY 21 nepřístupné bez známého HTTP kódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nejde o úplné pokrytí trhu. Oprava dat v rámci stejného běhu po odmítnutí neurčené plochy webem; kód webu nezměněn.",
+      "new_verified_candidates": 1,
+      "new_excluded_candidates": 1
     },
     "price_conflicts": [
       {
@@ -84859,10 +84862,10 @@
     }
   ],
   "github_written": true,
-  "published_at": "2026-12-30T23:44:45Z",
+  "published_at": "2026-12-30T23:50:30Z",
   "last_successful_check": "2026-12-31",
   "update_status": "partial",
-  "update_message": "Kontrola 31.12.2026: 1 nová ověřená investiční nabídka k prověření (původní2+kk Havlíčkova/1447907404 za3,79mil.Kč), mimo cenové statistiky a doporučení pro rozpory čisté plochy41,3/40,29m² a příslušenství.2 potvrzená zlevnění: Vaněčkova3+kk/N119603 4,395→4,15mil.Kč (-245tis.,-5,57%); náměstí Míru2+1/420260661 6,29→6,19mil.Kč (-100tis.,-1,59%). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská995407 nyní nepotvrzená a archivována s posledním checked_at30.12.: přímý Sreality opakovaně nedostupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen.37 hlavních nabídek,15 dalších objektů odděleně,115comparables a70 nových srovnávacích pozorování. Způsobilý vzorek23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny stále pod5 byty, automatický odhad a ziskovost nezjištěny. PerfectLiving JanaPalacha61,2m²/4,95mil.Kč výslovně Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena.35 zdrojových kontrol včetně12 požadovaných a místních RK; iDNES Gorkého dnes dostupný9,5mil.Kč, Reality.cz/CENTURY21 nepřístupné bez známéhoHTTPkódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nikoli úplné pokrytí trhu.",
+  "update_message": "Kontrola 31. 12. 2026: 1 nový ověřený kandidát 2+kk před rekonstrukcí, Havlíčkova/1447907404 za 3,79 mil. Kč. Kvůli rozporným výměrám (text 41,3 m², součet místností 40,29 m², odlišné příslušenství) zachován pouze ve vyloučených záznamech a comparables s čistou plochou null; mimo hlavní seznam, statistiky a doporučení. Dvě potvrzená zlevnění: Vaněčkova 3+kk/N119603 z 4,395 na 4,15 mil. Kč (−245 tis., −5,57 %); náměstí Míru 2+1/420260661 z 6,29 na 6,19 mil. Kč (−100 tis., −1,59 %). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská 995407 nepotvrzená a archivována s posledním checked_at 30. 12.: Sreality opakovaně nepřístupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen. Celkem 36 hlavních nabídek, 15 dalších objektů odděleně, 115 comparables a 70 nových srovnávacích pozorování. Způsobilý vzorek 23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny mají méně než 5 bytů, nedostatek dat pro automatické ocenění či doložení ziskovosti. Perfect Living, Jana Palacha 61,2 m² za nabídkových 4,95 mil. Kč: vlastní web uvádí Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena. Celkem 35 zdrojových kontrol včetně 12 požadovaných a místních RK; iDNES Gorkého dnes dostupný za 9,5 mil. Kč, Reality.cz/CENTURY 21 nepřístupné bez známého HTTP kódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nejde o úplné pokrytí trhu. Oprava dat v rámci stejného běhu po odmítnutí neurčené plochy webem; kód webu nezměněn.",
   "archive": [
     {
       "id": "market-20261029-0",
@@ -92809,15 +92812,30 @@
           "url": "https://perfectliving.cz/nemovitost/byt-2-1-mlada-boleslav-ii-jana-palacha",
           "verification": "retrieved_detail_reported_sold_not_realized_price"
         }
-      ]
+      ],
+      "location": "Mladá Boleslav – Mladá Boleslav II",
+      "type": "Byt 2+1",
+      "area_m2": 61.2,
+      "price_czk": 4950000,
+      "price_per_m2_czk": 80882,
+      "notes": "Vlastní konkrétní web výslovně Prodáno. Uvedených4,95mil.Kč je publikovaná nabídková cena, nikoli doložená realizovaná. Mimo aktuální nabídky a statistiky. Text sklep3m² versus parametr3,3m²; zachyceno pouze historicky.",
+      "note": "Vlastní konkrétní web výslovně Prodáno. Uvedených4,95mil.Kč je publikovaná nabídková cena, nikoli doložená realizovaná. Mimo aktuální nabídky a statistiky. Text sklep3m² versus parametr3,3m²; zachyceno pouze historicky.",
+      "renovation": null,
+      "other": null,
+      "resale": null,
+      "reserve": 15,
+      "analysisStatus": "nevyhodnoceno",
+      "linkType": "detail-overen",
+      "archive_reason": "Vlastní konkrétní web výslovně Prodáno. Uvedených4,95mil.Kč je publikovaná nabídková cena, nikoli doložená realizovaná. Mimo aktuální nabídky a statistiky. Text sklep3m² versus parametr3,3m²; zachyceno pouze historicky.",
+      "archived": true
     }
   ],
   "pipeline": {
-    "last_scheduled_publication": "2026-12-30T23:44:45Z",
+    "last_scheduled_publication": "2026-12-30T23:50:30Z",
     "last_manual_publication": "2026-11-18T23:59:48Z",
     "scheduled_publication_status": "published",
-    "note": "Denní zápis31.12.2026:1 nová nabídka a comparable Havlíčkova mimo statistiky,2 potvrzená zlevnění,1 dosavadní nabídka a comparable nepotvrzeny,70 nových srovnávacích pozorování. Historie zachována.",
-    "last_attempt_at": "2026-12-30T23:44:45Z",
+    "note": "Denní kontrola 31. 12. 2026: 1 nový ověřený kandidát a comparable Havlíčkova mimo hlavní seznam a statistiky, 2 potvrzená zlevnění, 1 dosavadní nabídka a comparable nepotvrzeny, 70 nových srovnávacích pozorování. Historie zachována. Oprava validace plochy v rámci téhož běhu.",
+    "last_attempt_at": "2026-12-30T23:50:30Z",
     "last_attempt_status": "published",
     "automation_id": "6ae3ab64b5288191b5258dacd66b3804"
   },
@@ -94198,12 +94216,12 @@
       "snapshot": "data/history/reality-2026-12-30T00-01-35Z.json"
     },
     {
-      "at": "2026-12-30T23:44:45Z",
+      "at": "2026-12-30T23:50:30Z",
       "kind": "naplánovaná",
       "status": "published",
       "checked_at": "2026-12-31",
-      "new_investment_properties": 1,
-      "new_items": 1,
+      "new_investment_properties": 0,
+      "new_items": 0,
       "new_additional_objects": 0,
       "new_comparables": 1,
       "new_unique_properties": 1,
@@ -94216,8 +94234,15 @@
       "comparable_observations_added": 70,
       "new_historical_tips": 1,
       "new_unresolved_candidates": 0,
-      "note": "Kontrola 31.12.2026: 1 nová ověřená investiční nabídka k prověření (původní2+kk Havlíčkova/1447907404 za3,79mil.Kč), mimo cenové statistiky a doporučení pro rozpory čisté plochy41,3/40,29m² a příslušenství.2 potvrzená zlevnění: Vaněčkova3+kk/N119603 4,395→4,15mil.Kč (-245tis.,-5,57%); náměstí Míru2+1/420260661 6,29→6,19mil.Kč (-100tis.,-1,59%). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská995407 nyní nepotvrzená a archivována s posledním checked_at30.12.: přímý Sreality opakovaně nedostupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen.37 hlavních nabídek,15 dalších objektů odděleně,115comparables a70 nových srovnávacích pozorování. Způsobilý vzorek23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny stále pod5 byty, automatický odhad a ziskovost nezjištěny. PerfectLiving JanaPalacha61,2m²/4,95mil.Kč výslovně Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena.35 zdrojových kontrol včetně12 požadovaných a místních RK; iDNES Gorkého dnes dostupný9,5mil.Kč, Reality.cz/CENTURY21 nepřístupné bez známéhoHTTPkódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nikoli úplné pokrytí trhu.",
-      "snapshot": "data/history/reality-2026-12-30T23-44-13Z.json"
+      "note": "Kontrola 31. 12. 2026: 1 nový ověřený kandidát 2+kk před rekonstrukcí, Havlíčkova/1447907404 za 3,79 mil. Kč. Kvůli rozporným výměrám (text 41,3 m², součet místností 40,29 m², odlišné příslušenství) zachován pouze ve vyloučených záznamech a comparables s čistou plochou null; mimo hlavní seznam, statistiky a doporučení. Dvě potvrzená zlevnění: Vaněčkova 3+kk/N119603 z 4,395 na 4,15 mil. Kč (−245 tis., −5,57 %); náměstí Míru 2+1/420260661 z 6,29 na 6,19 mil. Kč (−100 tis., −1,59 %). Datum záchytu není doložený okamžik úpravy u inzerenta. Dukelská 995407 nepotvrzená a archivována s posledním checked_at 30. 12.: Sreality opakovaně nepřístupný, ČESKÉREALITY bez detailu, Realingo i DomyBytyPozemky výslovně mimo nabídku; prodej nedoložen. Celkem 36 hlavních nabídek, 15 dalších objektů odděleně, 115 comparables a 70 nových srovnávacích pozorování. Způsobilý vzorek 23 beze změny složení; dvě zlevněné nabídky zůstávají mimo statistiky pro dosavadní nejasné výměry. Skupiny mají méně než 5 bytů, nedostatek dat pro automatické ocenění či doložení ziskovosti. Perfect Living, Jana Palacha 61,2 m² za nabídkových 4,95 mil. Kč: vlastní web uvádí Prodáno, pouze nový historický archivní tip, nikoli aktuální nabídka nebo doložená realizovaná cena. Celkem 35 zdrojových kontrol včetně 12 požadovaných a místních RK; iDNES Gorkého dnes dostupný za 9,5 mil. Kč, Reality.cz/CENTURY 21 nepřístupné bez známého HTTP kódu, Bidli/Dumrealit jen výpisy. Fotografie vizuálně neověřeny, možné mezipaměti; nejde o úplné pokrytí trhu. Oprava dat v rámci stejného běhu po odmítnutí neurčené plochy webem; kód webu nezměněn.",
+      "snapshot": "data/history/reality-2026-12-30T23-44-13Z.json",
+      "new_verified_candidates": 1,
+      "new_excluded_candidates": 1,
+      "intermediate_snapshot": "data/history/reality-2026-12-30T23-48-48Z.json",
+      "correction_note": "Nový kandidát přesunut z items do excluded pro neurčenou čistou plochu. První zveřejněný JSON web odmítl; opraveno v rámci stejného naplánovaného běhu bez nové kontroly.",
+      "initial_publication_at": "2026-12-30T23:44:45Z",
+      "initial_live_validation": "failed_unknown_area",
+      "correction_published_at": "2026-12-30T23:50:30Z"
     }
   ],
   "additional_objects_review": {
